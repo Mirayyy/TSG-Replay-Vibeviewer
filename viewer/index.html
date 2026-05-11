@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Replay Viewer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar__title">
+          <div class="eyebrow">Replay Viewer</div>
+          <h1 id="missionTitle">Loading replay…</h1>
+        </div>
+        <div class="topbar__meta">
+          <div id="mapName">Map</div>
+          <div id="replayStamp">Replay Time</div>
+        </div>
+      </header>
+
+      <section class="source-panel">
+        <div class="source-panel__body">
+          <section class="source-box">
+            <div class="pipeline-controls pipeline-controls--select">
+              <div class="pipeline-inline-label">Raw</div>
+              <label class="pipeline-field pipeline-field--wide">
+                <select id="rawFileSelect"></select>
+              </label>
+              <div class="pipeline-actions">
+                <button id="refreshRawButton" class="control-button control-button--secondary" type="button">
+                  Refresh
+                </button>
+                <button id="runPipelineButton" class="control-button" type="button">Build Replay</button>
+              </div>
+            </div>
+          </section>
+          <section class="source-box">
+            <div class="pipeline-controls pipeline-controls--upload">
+              <div class="pipeline-inline-label">Upload</div>
+              <label class="pipeline-field pipeline-field--file">
+                <input id="rawUploadInput" type="file" accept=".txt,.log,.json" />
+              </label>
+              <div class="pipeline-actions">
+                <button id="uploadRawButton" class="control-button control-button--secondary" type="button">
+                  Save To Raw
+                </button>
+              </div>
+            </div>
+          </section>
+          <div id="pipelineStatus" class="pipeline-status source-panel__status"></div>
+        </div>
+      </section>
+
+      <main class="layout">
+        <aside class="panel panel--players">
+          <div class="panel__header">
+            <h2>Units</h2>
+            <div id="playerSummary" class="panel__hint">0 players</div>
+          </div>
+          <div class="panel__toolbar">
+            <details class="filter-panel" open>
+              <summary class="filter-panel__summary">Sides</summary>
+              <div id="unitSideTabs" class="unit-side-tabs"></div>
+            </details>
+            <details class="filter-panel" open>
+              <summary class="filter-panel__summary">Unit Status</summary>
+              <div id="unitStateFilters" class="unit-state-filters"></div>
+            </details>
+          </div>
+          <div id="playersList" class="players-list"></div>
+        </aside>
+
+        <section class="panel panel--center">
+          <div class="panel__header">
+            <h2>Replay</h2>
+            <div id="frameSummary" class="panel__hint">Frame 0</div>
+          </div>
+
+          <section class="status-strip">
+            <div class="status-chip">
+              <span class="status-chip__label">Frame</span>
+              <span id="currentFrameValue" class="status-chip__value">0</span>
+            </div>
+            <div class="status-chip">
+              <span class="status-chip__label">Time</span>
+              <span id="currentTimeValue" class="status-chip__value">00:00</span>
+            </div>
+            <div class="status-chip">
+              <span class="status-chip__label">Game Time</span>
+              <span id="gameTimeValue" class="status-chip__value">--:--</span>
+            </div>
+            <div class="status-chip">
+              <span class="status-chip__label">Events</span>
+              <span id="currentEventCount" class="status-chip__value">0</span>
+            </div>
+          </section>
+
+          <section class="controls">
+            <button id="playPauseButton" class="control-button" type="button">Play</button>
+            <button id="prevFrameButton" class="control-button control-button--secondary" type="button">
+              Prev
+            </button>
+            <button id="nextFrameButton" class="control-button control-button--secondary" type="button">
+              Next
+            </button>
+            <button id="prevEventButton" class="control-button control-button--secondary" type="button">
+              Prev Event
+            </button>
+            <button id="nextEventButton" class="control-button control-button--secondary" type="button">
+              Next Event
+            </button>
+            <label class="speed-select">
+              <span>Speed</span>
+              <select id="speedSelect">
+                <option value="0.25">0.25x</option>
+                <option value="0.5">0.5x</option>
+                <option value="1" selected>1x</option>
+                <option value="2">2x</option>
+                <option value="4">4x</option>
+              </select>
+            </label>
+          </section>
+
+          <label class="timeline">
+            <span class="timeline__label">Timeline</span>
+            <div id="timelineMarkers" class="timeline-markers"></div>
+            <input id="frameSlider" type="range" min="0" max="0" value="0" />
+          </label>
+
+          <section class="split-panel">
+            <div class="subpanel">
+              <div class="subpanel__header">
+                <h3>Current Frame Events</h3>
+              </div>
+              <div id="currentFrameEvents" class="event-cards"></div>
+            </div>
+
+            <div class="subpanel">
+              <div class="subpanel__header">
+                <h3>Frame State</h3>
+              </div>
+              <div id="frameStateSummary" class="frame-state-summary"></div>
+              <div class="subpanel__header subpanel__header--secondary">
+                <h3>Object</h3>
+              </div>
+              <div id="objectInspector" class="object-inspector"></div>
+            </div>
+          </section>
+        </section>
+
+        <aside class="panel panel--events">
+          <div class="panel__header">
+            <h2>Event Log</h2>
+            <div id="eventSummary" class="panel__hint">0 events</div>
+          </div>
+          <div id="eventFilters" class="event-filters"></div>
+          <div id="eventsTimeline" class="events-timeline"></div>
+        </aside>
+      </main>
+    </div>
+
+    <template id="eventCardTemplate">
+      <article class="event-card" role="button" tabindex="0">
+        <div class="event-card__time"></div>
+        <div class="event-card__title"></div>
+        <div class="event-card__meta"></div>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>

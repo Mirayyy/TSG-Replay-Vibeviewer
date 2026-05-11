@@ -1,0 +1,30 @@
+{
+  "sourceFile": "T3_2026-05-09-22-58-16_TSG@197_St_shish_kebab_v6.lythium.txt",
+  "parseMode": "raw",
+  "mapName": "lythium",
+  "missionName": "TSG@197_St_shish_kebab_v6",
+  "replayTimestamp": "2026-05-09-22-58-16",
+  "gameTime": {
+    "year": 2017,
+    "month": 10,
+    "day": 6,
+    "hour": 7,
+    "minute": 49
+  },
+  "loggerVersion": 5,
+  "counts": {
+    "frames": 1601,
+    "initEvents": 407,
+    "mainEvents": 1538,
+    "markers": 14,
+    "totalStates": 428663,
+    "stateChunkSize": 250,
+    "stateChunks": 7
+  },
+  "timeline": {
+    "firstFrameIndex": 0,
+    "firstFrameTimeSec": 0,
+    "lastFrameIndex": 1600,
+    "lastFrameTimeSec": 8025
+  }
+}

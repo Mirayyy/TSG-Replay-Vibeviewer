@@ -1,0 +1,3647 @@
+{
+  "frames": [
+    {
+      "frameIndex": 0,
+      "timeSec": 0,
+      "events": [
+        {
+          "eventId": 1,
+          "entityId": 35,
+          "initialName": "(бот) Samuel Griffiths",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Company Commander@Company Headquarters (1-1)",
+          "owner": 248
+        },
+        {
+          "eventId": 1,
+          "entityId": 36,
+          "initialName": "(бот) Wallace Brown",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Company Sergeant",
+          "owner": 214
+        },
+        {
+          "eventId": 1,
+          "entityId": 37,
+          "initialName": "(бот) Montgomery Watson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "UAV operator",
+          "owner": 102
+        },
+        {
+          "eventId": 1,
+          "entityId": 38,
+          "initialName": "(бот) Owen Coburn",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "ACV Gunner",
+          "owner": 162
+        },
+        {
+          "eventId": 1,
+          "entityId": 39,
+          "initialName": "(бот) Henry Hall",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "ACV Driver",
+          "owner": 88
+        },
+        {
+          "eventId": 1,
+          "entityId": 40,
+          "initialName": "(бот) Thomas Spiegelman",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-2",
+          "slot": "Platoon Commander@1st Platoon Headquarters (1-2)",
+          "owner": 35
+        },
+        {
+          "eventId": 1,
+          "entityId": 41,
+          "initialName": "(бот) William Burr",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-2",
+          "slot": "Platoon Sergeant",
+          "owner": 161
+        },
+        {
+          "eventId": 1,
+          "entityId": 42,
+          "initialName": "(бот) Thomas Hall",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-2",
+          "slot": "Radio Operator",
+          "owner": 323
+        },
+        {
+          "eventId": 1,
+          "entityId": 43,
+          "initialName": "(бот) Chris Santorum",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Squad Leader@1P 1S Rifle Squad (1-3)",
+          "owner": 97
+        },
+        {
+          "eventId": 1,
+          "entityId": 44,
+          "initialName": "(бот) Quinton Morris",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Team Leader",
+          "owner": 300
+        },
+        {
+          "eventId": 1,
+          "entityId": 45,
+          "initialName": "(бот) Jamie Wood",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Machine Gunner",
+          "owner": 222
+        },
+        {
+          "eventId": 1,
+          "entityId": 46,
+          "initialName": "(бот) Spencer Conrad",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Rifleman",
+          "owner": 210
+        },
+        {
+          "eventId": 1,
+          "entityId": 47,
+          "initialName": "(бот) Thomas Wilson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Team Leader",
+          "owner": 306
+        },
+        {
+          "eventId": 1,
+          "entityId": 48,
+          "initialName": "(бот) Keith Reed",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Machine Gunner",
+          "owner": 140
+        },
+        {
+          "eventId": 1,
+          "entityId": 49,
+          "initialName": "(бот) George Faulkner",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Rifleman",
+          "owner": 106
+        },
+        {
+          "eventId": 1,
+          "entityId": 50,
+          "initialName": "(бот) Edward Bennett",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "ACV Gunner",
+          "owner": 59
+        },
+        {
+          "eventId": 1,
+          "entityId": 51,
+          "initialName": "(бот) Ethan Byrne",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "ACV Driver",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 52,
+          "initialName": "(бот) Reggie Johnson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Squad Leader@1P 2S Rifle Squad (1-4)",
+          "owner": 111
+        },
+        {
+          "eventId": 1,
+          "entityId": 53,
+          "initialName": "(бот) Greer Kelly",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Team Leader",
+          "owner": 25
+        },
+        {
+          "eventId": 1,
+          "entityId": 54,
+          "initialName": "(бот) Edward Hughes",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Machine Gunner",
+          "owner": 26
+        },
+        {
+          "eventId": 1,
+          "entityId": 55,
+          "initialName": "(бот) Harvey Martin",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Rifleman",
+          "owner": 283
+        },
+        {
+          "eventId": 1,
+          "entityId": 56,
+          "initialName": "(бот) Harrison Jackson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Team Leader",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 57,
+          "initialName": "(бот) Charles Faulkner",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Machine Gunner",
+          "owner": 167
+        },
+        {
+          "eventId": 1,
+          "entityId": 58,
+          "initialName": "(бот) Cameron Wilson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Rifleman",
+          "owner": 246
+        },
+        {
+          "eventId": 1,
+          "entityId": 59,
+          "initialName": "(бот) Jack Moore",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "ACV Gunner",
+          "owner": 294
+        },
+        {
+          "eventId": 1,
+          "entityId": 60,
+          "initialName": "(бот) Daniel Williams",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "ACV Driver",
+          "owner": 24
+        },
+        {
+          "eventId": 1,
+          "entityId": 61,
+          "initialName": "(бот) Conor Abbey",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Squad Leader@1P 3S Rifle Squad (1-5)",
+          "owner": 287
+        },
+        {
+          "eventId": 1,
+          "entityId": 62,
+          "initialName": "(бот) George Harrison",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Team Leader",
+          "owner": 228
+        },
+        {
+          "eventId": 1,
+          "entityId": 63,
+          "initialName": "(бот) Jamie Thomas",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Machine Gunner",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 64,
+          "initialName": "(бот) Harvey Morris",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Rifleman",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 65,
+          "initialName": "(бот) Ashton Davis",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Team Leader",
+          "owner": 169
+        },
+        {
+          "eventId": 1,
+          "entityId": 66,
+          "initialName": "(бот) Geoff Evans",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Machine Gunner",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 67,
+          "initialName": "(бот) Henry Lewis",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Rifleman",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 68,
+          "initialName": "(бот) Dylan Campbell",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "ACV Gunner",
+          "owner": 204
+        },
+        {
+          "eventId": 1,
+          "entityId": 69,
+          "initialName": "(бот) Sykes Taylor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "ACV Driver",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 70,
+          "initialName": "(бот) Chad O'Brien",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-6",
+          "slot": "Platoon Commander@2nd Platoon Headquarters (1-6)",
+          "owner": 296
+        },
+        {
+          "eventId": 1,
+          "entityId": 71,
+          "initialName": "(бот) Sykes King",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-6",
+          "slot": "Platoon Sergeant",
+          "owner": 43
+        },
+        {
+          "eventId": 1,
+          "entityId": 72,
+          "initialName": "(бот) Matthew Dayton",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 1-6",
+          "slot": "Radio Operator",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 73,
+          "initialName": "(бот) Noah Johnson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Squad Leader@2P 1S Rifle Squad (2-1)",
+          "owner": 112
+        },
+        {
+          "eventId": 1,
+          "entityId": 74,
+          "initialName": "(бот) Jacob Johnson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Team Leader",
+          "owner": 61
+        },
+        {
+          "eventId": 1,
+          "entityId": 75,
+          "initialName": "(бот) Ian Williams",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Machine Gunner",
+          "owner": 289
+        },
+        {
+          "eventId": 1,
+          "entityId": 76,
+          "initialName": "(бот) Matthew Blackburn",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Rifleman",
+          "owner": 29
+        },
+        {
+          "eventId": 1,
+          "entityId": 77,
+          "initialName": "(бот) Liam Clarke",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Team Leader",
+          "owner": 272
+        },
+        {
+          "eventId": 1,
+          "entityId": 78,
+          "initialName": "(бот) Harry Williams",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Machine Gunner",
+          "owner": 34
+        },
+        {
+          "eventId": 1,
+          "entityId": 79,
+          "initialName": "(бот) Lewis Martin",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Rifleman",
+          "owner": 317
+        },
+        {
+          "eventId": 1,
+          "entityId": 80,
+          "initialName": "(бот) Danny Thomas",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "ACV Gunner",
+          "owner": 303
+        },
+        {
+          "eventId": 1,
+          "entityId": 81,
+          "initialName": "(бот) Liam Campbell",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "ACV Driver",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 82,
+          "initialName": "(бот) Terrence Thomson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Squad Leader@2P 2S Rifle Squad (2-2)",
+          "owner": 223
+        },
+        {
+          "eventId": 1,
+          "entityId": 83,
+          "initialName": "(бот) Henry Robinson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Team Leader",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 84,
+          "initialName": "(бот) Samuel Abbey",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Machine Gunner",
+          "owner": 104
+        },
+        {
+          "eventId": 1,
+          "entityId": 85,
+          "initialName": "(бот) Cameron Murphy",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Rifleman",
+          "owner": 299
+        },
+        {
+          "eventId": 1,
+          "entityId": 86,
+          "initialName": "(бот) David Newton",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Team Leader",
+          "owner": 267
+        },
+        {
+          "eventId": 1,
+          "entityId": 87,
+          "initialName": "(бот) Oscar Price",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Machine Gunner",
+          "owner": 252
+        },
+        {
+          "eventId": 1,
+          "entityId": 88,
+          "initialName": "(бот) Toby Young",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Rifleman",
+          "owner": 53
+        },
+        {
+          "eventId": 1,
+          "entityId": 89,
+          "initialName": "(бот) Chris Phillips",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "ACV Gunner",
+          "owner": 51
+        },
+        {
+          "eventId": 1,
+          "entityId": 90,
+          "initialName": "(бот) Alexander Edwards",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "ACV Driver",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 91,
+          "initialName": "(бот) Jake Robinson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Platoon Commander@3rd Platoon Headquarters (2-3)",
+          "owner": 117
+        },
+        {
+          "eventId": 1,
+          "entityId": 92,
+          "initialName": "(бот) Conor Lee",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Platoon Sergeant",
+          "owner": 227
+        },
+        {
+          "eventId": 1,
+          "entityId": 93,
+          "initialName": "(бот) Brian Thomson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Radio Operator",
+          "owner": 67
+        },
+        {
+          "eventId": 1,
+          "entityId": 94,
+          "initialName": "(бот) Thomas Warren",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Medic",
+          "owner": 320
+        },
+        {
+          "eventId": 1,
+          "entityId": 95,
+          "initialName": "(бот) Ryan Reed",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Squad Leader@3P 1S Rifle Squad (2-4)",
+          "owner": 20
+        },
+        {
+          "eventId": 1,
+          "entityId": 96,
+          "initialName": "(бот) Henry Martinez",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Team Leader",
+          "owner": 160
+        },
+        {
+          "eventId": 1,
+          "entityId": 97,
+          "initialName": "(бот) Ewan Newton",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Machine Gunner",
+          "owner": 74
+        },
+        {
+          "eventId": 1,
+          "entityId": 98,
+          "initialName": "(бот) Owen Harrison",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Assistant Machine Gunner",
+          "owner": 77
+        },
+        {
+          "eventId": 1,
+          "entityId": 99,
+          "initialName": "(бот) Harrison Newton",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Rifleman",
+          "owner": 279
+        },
+        {
+          "eventId": 1,
+          "entityId": 100,
+          "initialName": "(бот) Oscar O'Connor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Team Leader",
+          "owner": 233
+        },
+        {
+          "eventId": 1,
+          "entityId": 101,
+          "initialName": "(бот) Thomas Wood",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Machine Gunner",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 102,
+          "initialName": "(бот) Conor Byrne",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Assistant Machine Gunner",
+          "owner": 2
+        },
+        {
+          "eventId": 1,
+          "entityId": 103,
+          "initialName": "(бот) Andy Thomson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Rifleman",
+          "owner": 75
+        },
+        {
+          "eventId": 1,
+          "entityId": 104,
+          "initialName": "(бот) George Taylor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Squad Leader@3P 2S Rifle Squad (2-5)",
+          "owner": 312
+        },
+        {
+          "eventId": 1,
+          "entityId": 105,
+          "initialName": "(бот) Sykes Taylor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Team Leader",
+          "owner": 277
+        },
+        {
+          "eventId": 1,
+          "entityId": 106,
+          "initialName": "(бот) Brian Conrad",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Machine Gunner",
+          "owner": 307
+        },
+        {
+          "eventId": 1,
+          "entityId": 107,
+          "initialName": "(бот) Alexander Evans",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Assistant Machine Gunner",
+          "owner": 295
+        },
+        {
+          "eventId": 1,
+          "entityId": 108,
+          "initialName": "(бот) Dixon Abbey",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Rifleman",
+          "owner": 121
+        },
+        {
+          "eventId": 1,
+          "entityId": 109,
+          "initialName": "(бот) Tyler Walsh",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Team Leader",
+          "owner": 316
+        },
+        {
+          "eventId": 1,
+          "entityId": 110,
+          "initialName": "(бот) Toby O'Connor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Machine Gunner",
+          "owner": 312
+        },
+        {
+          "eventId": 1,
+          "entityId": 111,
+          "initialName": "(бот) Jake Ryan",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Assistant Machine Gunner",
+          "owner": 94
+        },
+        {
+          "eventId": 1,
+          "entityId": 112,
+          "initialName": "(бот) Jamie Thomson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Rifleman",
+          "owner": 275
+        },
+        {
+          "eventId": 1,
+          "entityId": 113,
+          "initialName": "(бот) Ben Evans",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Squad Leader@3P 3S Rifle Squad (2-6)",
+          "owner": 274
+        },
+        {
+          "eventId": 1,
+          "entityId": 114,
+          "initialName": "(бот) Jacob Campbell",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Team Leader",
+          "owner": 292
+        },
+        {
+          "eventId": 1,
+          "entityId": 115,
+          "initialName": "(бот) Nathan Conrad",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Machine Gunner",
+          "owner": 65
+        },
+        {
+          "eventId": 1,
+          "entityId": 116,
+          "initialName": "(бот) Cameron Taylor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Assistant Machine Gunner",
+          "owner": 290
+        },
+        {
+          "eventId": 1,
+          "entityId": 117,
+          "initialName": "(бот) Thomas Hall",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Rifleman",
+          "owner": 274
+        },
+        {
+          "eventId": 1,
+          "entityId": 118,
+          "initialName": "(бот) William Brown",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Team Leader",
+          "owner": 257
+        },
+        {
+          "eventId": 1,
+          "entityId": 119,
+          "initialName": "(бот) David Walker",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Machine Gunner",
+          "owner": 286
+        },
+        {
+          "eventId": 1,
+          "entityId": 120,
+          "initialName": "(бот) Greer Williams",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Assistant Machine Gunner",
+          "owner": 274
+        },
+        {
+          "eventId": 1,
+          "entityId": 121,
+          "initialName": "(бот) Ben Reed",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Rifleman",
+          "owner": 50
+        },
+        {
+          "eventId": 1,
+          "entityId": 122,
+          "initialName": "(бот) Ryan Johnson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "TOW Commander@TOW Group (3-1)",
+          "owner": 250
+        },
+        {
+          "eventId": 1,
+          "entityId": 123,
+          "initialName": "(бот) Shawn Taylor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "TOW Gunner",
+          "owner": 250
+        },
+        {
+          "eventId": 1,
+          "entityId": 124,
+          "initialName": "(бот) Rhys Newton",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "TOW Driver",
+          "owner": 250
+        },
+        {
+          "eventId": 1,
+          "entityId": 125,
+          "initialName": "(бот) Shawn Taylor",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Tank commander @Leopard 2A4 (3-2)",
+          "owner": 260
+        },
+        {
+          "eventId": 1,
+          "entityId": 126,
+          "initialName": "(бот) Liam Blackburn",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Operator",
+          "owner": 260
+        },
+        {
+          "eventId": 1,
+          "entityId": 127,
+          "initialName": "(бот) George Dayton",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Loader",
+          "owner": 64
+        },
+        {
+          "eventId": 1,
+          "entityId": 128,
+          "initialName": "(бот) Harry Dorgan",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Driver",
+          "owner": 297
+        },
+        {
+          "eventId": 1,
+          "entityId": 129,
+          "initialName": "(бот) Jacob Nelson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Tank commander @Leopard 2A4 (3-3)",
+          "owner": 142
+        },
+        {
+          "eventId": 1,
+          "entityId": 130,
+          "initialName": "(бот) Connor Johnson",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Operator",
+          "owner": 131
+        },
+        {
+          "eventId": 1,
+          "entityId": 131,
+          "initialName": "(бот) Dwan Evans",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Loader",
+          "owner": 145
+        },
+        {
+          "eventId": 1,
+          "entityId": 132,
+          "initialName": "(бот) Callum Davies",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Driver",
+          "owner": 195
+        },
+        {
+          "eventId": 1,
+          "entityId": 133,
+          "initialName": "(бот) Rhys Roberts",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-4",
+          "slot": "Medic leader@Medical section (3-4)",
+          "owner": 253
+        },
+        {
+          "eventId": 1,
+          "entityId": 134,
+          "initialName": "(бот) Jake Rollins",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-4",
+          "slot": "Medic",
+          "owner": 193
+        },
+        {
+          "eventId": 1,
+          "entityId": 135,
+          "initialName": "(бот) James Hall",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-4",
+          "slot": "Medic",
+          "owner": 207
+        },
+        {
+          "eventId": 1,
+          "entityId": 136,
+          "initialName": "(бот) Harry Davis",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-5",
+          "slot": "Artillery commander @M119 howitzer (3-5)",
+          "owner": 8
+        },
+        {
+          "eventId": 1,
+          "entityId": 137,
+          "initialName": "(бот) Harrison Clark",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-5",
+          "slot": "Gunner",
+          "owner": 314
+        },
+        {
+          "eventId": 1,
+          "entityId": 138,
+          "initialName": "(бот) Lucas Morgan",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-5",
+          "slot": "Loader",
+          "owner": 8
+        },
+        {
+          "eventId": 1,
+          "entityId": 139,
+          "initialName": "(бот) Charlie Smith",
+          "unitClassname": "B_Survivor_F",
+          "sideId": 0,
+          "displayType": "Man",
+          "group": "Alpha 3-5",
+          "slot": "Ammo bearer",
+          "owner": 8
+        },
+        {
+          "eventId": 1,
+          "entityId": 140,
+          "initialName": "(бот) Qasim Shah",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Командир роты",
+          "owner": 147
+        },
+        {
+          "eventId": 1,
+          "entityId": 141,
+          "initialName": "(бот) Azim Karizi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Заместитель командир роты",
+          "owner": 322
+        },
+        {
+          "eventId": 1,
+          "entityId": 142,
+          "initialName": "(бот) Habib Saikal",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Санинструктор",
+          "owner": 213
+        },
+        {
+          "eventId": 1,
+          "entityId": 143,
+          "initialName": "(бот) Amir Anwari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Стрелок БТР-80А",
+          "owner": 185
+        },
+        {
+          "eventId": 1,
+          "entityId": 144,
+          "initialName": "(бот) Azim Ajani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-1",
+          "slot": "Водитель БТР-80А",
+          "owner": 146
+        },
+        {
+          "eventId": 1,
+          "entityId": 145,
+          "initialName": "(бот) Qasim Kohzad",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-2",
+          "slot": "Командир взвода",
+          "owner": 268
+        },
+        {
+          "eventId": 1,
+          "entityId": 146,
+          "initialName": "(бот) Sadat Gailani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Командир отделения",
+          "owner": 79
+        },
+        {
+          "eventId": 1,
+          "entityId": 147,
+          "initialName": "(бот) Abdul-Wahhab Amani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Старший стрелок",
+          "owner": 170
+        },
+        {
+          "eventId": 1,
+          "entityId": 148,
+          "initialName": "(бот) Mahmood Faruqi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Пулеметчик",
+          "owner": 254
+        },
+        {
+          "eventId": 1,
+          "entityId": 149,
+          "initialName": "(бот) Abbas Jawadi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Помощник пулеметчика",
+          "owner": 238
+        },
+        {
+          "eventId": 1,
+          "entityId": 150,
+          "initialName": "(бот) Amir Habibi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Гранатаметчик",
+          "owner": 19
+        },
+        {
+          "eventId": 1,
+          "entityId": 151,
+          "initialName": "(бот) Jamal Mohammadi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Помощник гранатометчика",
+          "owner": 11
+        },
+        {
+          "eventId": 1,
+          "entityId": 152,
+          "initialName": "(бот) Abdullah Kakar",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Стрелок СВД",
+          "owner": 38
+        },
+        {
+          "eventId": 1,
+          "entityId": 153,
+          "initialName": "(бот) Idris Khara",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Стрелок БТР-80А",
+          "owner": 10
+        },
+        {
+          "eventId": 1,
+          "entityId": 154,
+          "initialName": "(бот) Ali Ahmed-Jan",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-3",
+          "slot": "Водитель БТР-80А",
+          "owner": 164
+        },
+        {
+          "eventId": 1,
+          "entityId": 155,
+          "initialName": "(бот) Sibhatullah Tanwir",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Командир отделения",
+          "owner": 148
+        },
+        {
+          "eventId": 1,
+          "entityId": 156,
+          "initialName": "(бот) Latif Tanwir",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Старший стрелок",
+          "owner": 305
+        },
+        {
+          "eventId": 1,
+          "entityId": 157,
+          "initialName": "(бот) Jafar Kakar",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Пулеметчик",
+          "owner": 159
+        },
+        {
+          "eventId": 1,
+          "entityId": 158,
+          "initialName": "(бот) Aslan Khusraw",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Помощник пулеметчика",
+          "owner": 58
+        },
+        {
+          "eventId": 1,
+          "entityId": 159,
+          "initialName": "(бот) Bashir Anwari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Гранатаметчик",
+          "owner": 149
+        },
+        {
+          "eventId": 1,
+          "entityId": 160,
+          "initialName": "(бот) Jajil Takhtar",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Помощник гранатометчика",
+          "owner": 310
+        },
+        {
+          "eventId": 1,
+          "entityId": 161,
+          "initialName": "(бот) Kabir Wardak",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Стрелок СВД",
+          "owner": 76
+        },
+        {
+          "eventId": 1,
+          "entityId": 162,
+          "initialName": "(бот) Mahmood Gailani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Стрелок БТР-80А",
+          "owner": 119
+        },
+        {
+          "eventId": 1,
+          "entityId": 163,
+          "initialName": "(бот) Jajil Jalali",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-4",
+          "slot": "Водитель БТР-80А",
+          "owner": 126
+        },
+        {
+          "eventId": 1,
+          "entityId": 164,
+          "initialName": "(бот) Abdul-Wahhab Kohzad",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Командир отделения",
+          "owner": 200
+        },
+        {
+          "eventId": 1,
+          "entityId": 165,
+          "initialName": "(бот) Karim Saikal",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Старший стрелок",
+          "owner": 15
+        },
+        {
+          "eventId": 1,
+          "entityId": 166,
+          "initialName": "(бот) Ehsan Amani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Пулеметчик",
+          "owner": 125
+        },
+        {
+          "eventId": 1,
+          "entityId": 167,
+          "initialName": "(бот) Basharat Amani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Помощник пулеметчика",
+          "owner": 137
+        },
+        {
+          "eventId": 1,
+          "entityId": 168,
+          "initialName": "(бот) Haikal Habibzai",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Гранатаметчик",
+          "owner": 201
+        },
+        {
+          "eventId": 1,
+          "entityId": 169,
+          "initialName": "(бот) Kabir Bakhtari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Помощник гранатометчика",
+          "owner": 291
+        },
+        {
+          "eventId": 1,
+          "entityId": 170,
+          "initialName": "(бот) Luqman Anwari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Стрелок СВД",
+          "owner": 247
+        },
+        {
+          "eventId": 1,
+          "entityId": 171,
+          "initialName": "(бот) Haikal Tanwir",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Стрелок БТР-80А",
+          "owner": 177
+        },
+        {
+          "eventId": 1,
+          "entityId": 172,
+          "initialName": "(бот) Abdul-Wahhab Yusufzai",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-5",
+          "slot": "Водитель БТР-80А",
+          "owner": 284
+        },
+        {
+          "eventId": 1,
+          "entityId": 173,
+          "initialName": "(бот) Akbar Karizi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 1-6",
+          "slot": "Командир взвода",
+          "owner": 258
+        },
+        {
+          "eventId": 1,
+          "entityId": 174,
+          "initialName": "(бот) Luqman Amin",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Командир отделения",
+          "owner": 41
+        },
+        {
+          "eventId": 1,
+          "entityId": 175,
+          "initialName": "(бот) Jamal Khoram",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Старший стрелок",
+          "owner": 150
+        },
+        {
+          "eventId": 1,
+          "entityId": 176,
+          "initialName": "(бот) Adil Sangeen",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Пулеметчик",
+          "owner": 87
+        },
+        {
+          "eventId": 1,
+          "entityId": 177,
+          "initialName": "(бот) Faisal Rahimi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Помощник пулеметчика",
+          "owner": 315
+        },
+        {
+          "eventId": 1,
+          "entityId": 178,
+          "initialName": "(бот) Jamal Aybak",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Гранатаметчик",
+          "owner": 84
+        },
+        {
+          "eventId": 1,
+          "entityId": 179,
+          "initialName": "(бот) Hafiz Hakimi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Помощник гранатометчика",
+          "owner": 301
+        },
+        {
+          "eventId": 1,
+          "entityId": 180,
+          "initialName": "(бот) Arif Aybak",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Стрелок СВД",
+          "owner": 81
+        },
+        {
+          "eventId": 1,
+          "entityId": 181,
+          "initialName": "(бот) Ismail Kohzad",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Стрелок БТР-80А",
+          "owner": 302
+        },
+        {
+          "eventId": 1,
+          "entityId": 182,
+          "initialName": "(бот) Abdullah Amin",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-1",
+          "slot": "Водитель БТР-80А",
+          "owner": 18
+        },
+        {
+          "eventId": 1,
+          "entityId": 183,
+          "initialName": "(бот) Hussein Mohammadi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Командир отделения",
+          "owner": 270
+        },
+        {
+          "eventId": 1,
+          "entityId": 184,
+          "initialName": "(бот) Qasim Bakhtari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Старший стрелок",
+          "owner": 172
+        },
+        {
+          "eventId": 1,
+          "entityId": 185,
+          "initialName": "(бот) Faisal Zamani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Пулеметчик",
+          "owner": 124
+        },
+        {
+          "eventId": 1,
+          "entityId": 186,
+          "initialName": "(бот) Hussein Ahmed-Jan",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Помощник пулеметчика",
+          "owner": 91
+        },
+        {
+          "eventId": 1,
+          "entityId": 187,
+          "initialName": "(бот) Hasib Tanwir",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Гранатаметчик",
+          "owner": 63
+        },
+        {
+          "eventId": 1,
+          "entityId": 188,
+          "initialName": "(бот) Jabr Yusufzai",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Помощник гранатометчика",
+          "owner": 158
+        },
+        {
+          "eventId": 1,
+          "entityId": 189,
+          "initialName": "(бот) Ehsan Tanwir",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Стрелок СВД",
+          "owner": 173
+        },
+        {
+          "eventId": 1,
+          "entityId": 190,
+          "initialName": "(бот) Abbas Zakhilwal",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Стрелок БТР-80А",
+          "owner": 313
+        },
+        {
+          "eventId": 1,
+          "entityId": 191,
+          "initialName": "(бот) Luqman Amin",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-2",
+          "slot": "Водитель БТР-80А",
+          "owner": 197
+        },
+        {
+          "eventId": 1,
+          "entityId": 192,
+          "initialName": "(бот) Arif Takhtar",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Командир отделения",
+          "owner": 107
+        },
+        {
+          "eventId": 1,
+          "entityId": 193,
+          "initialName": "(бот) Jafar Khalili",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Старший стрелок",
+          "owner": 141
+        },
+        {
+          "eventId": 1,
+          "entityId": 194,
+          "initialName": "(бот) Umar Hakimi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Пулеметчик",
+          "owner": 135
+        },
+        {
+          "eventId": 1,
+          "entityId": 195,
+          "initialName": "(бот) Amir Spanta",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Помощник пулеметчика",
+          "owner": 78
+        },
+        {
+          "eventId": 1,
+          "entityId": 196,
+          "initialName": "(бот) Umar Khoram",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Гранатаметчик",
+          "owner": 321
+        },
+        {
+          "eventId": 1,
+          "entityId": 197,
+          "initialName": "(бот) Hasan Noori",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Помощник гранатометчика",
+          "owner": 23
+        },
+        {
+          "eventId": 1,
+          "entityId": 198,
+          "initialName": "(бот) Hasib Karizi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Стрелок СВД",
+          "owner": 311
+        },
+        {
+          "eventId": 1,
+          "entityId": 199,
+          "initialName": "(бот) Jamal Khalili",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Стрелок БТР-80А",
+          "owner": 285
+        },
+        {
+          "eventId": 1,
+          "entityId": 200,
+          "initialName": "(бот) Mahmood Bahadur",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-3",
+          "slot": "Водитель БТР-80А",
+          "owner": 107
+        },
+        {
+          "eventId": 1,
+          "entityId": 201,
+          "initialName": "(бот) Khairullah Ajani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-4",
+          "slot": "Командир взвода",
+          "owner": 309
+        },
+        {
+          "eventId": 1,
+          "entityId": 202,
+          "initialName": "(бот) Luqman Mohammadi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Командир отделения",
+          "owner": 278
+        },
+        {
+          "eventId": 1,
+          "entityId": 203,
+          "initialName": "(бот) Abdul-Aziz Bahadur",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Старший стрелок",
+          "owner": 113
+        },
+        {
+          "eventId": 1,
+          "entityId": 204,
+          "initialName": "(бот) Hasib Khoram",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Пулеметчик",
+          "owner": 120
+        },
+        {
+          "eventId": 1,
+          "entityId": 205,
+          "initialName": "(бот) Farid Ghafurzai",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Помощник пулеметчика",
+          "owner": 215
+        },
+        {
+          "eventId": 1,
+          "entityId": 206,
+          "initialName": "(бот) Sibhatullah Gailani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Гранатаметчик",
+          "owner": 103
+        },
+        {
+          "eventId": 1,
+          "entityId": 207,
+          "initialName": "(бот) Abbas Zamani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Помощник гранатометчика",
+          "owner": 226
+        },
+        {
+          "eventId": 1,
+          "entityId": 208,
+          "initialName": "(бот) Jafar Ajani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Стрелок СВД",
+          "owner": 98
+        },
+        {
+          "eventId": 1,
+          "entityId": 209,
+          "initialName": "(бот) Bashir Siddiqi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Стрелок БТР-80",
+          "owner": 308
+        },
+        {
+          "eventId": 1,
+          "entityId": 210,
+          "initialName": "(бот) Farid Ghafurzai",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-5",
+          "slot": "Водитель БТР-80",
+          "owner": 27
+        },
+        {
+          "eventId": 1,
+          "entityId": 211,
+          "initialName": "(бот) Umar Muhtaram",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Командир отделения",
+          "owner": 7
+        },
+        {
+          "eventId": 1,
+          "entityId": 212,
+          "initialName": "(бот) Idris Tanwir",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Старший стрелок",
+          "owner": 136
+        },
+        {
+          "eventId": 1,
+          "entityId": 213,
+          "initialName": "(бот) Hussein Mohammadi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Пулеметчик",
+          "owner": 221
+        },
+        {
+          "eventId": 1,
+          "entityId": 214,
+          "initialName": "(бот) Abdul-Wahhab Bakhtari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Помощник пулеметчика",
+          "owner": 187
+        },
+        {
+          "eventId": 1,
+          "entityId": 215,
+          "initialName": "(бот) Abdul-Qadir Anwari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Гранатаметчик",
+          "owner": 188
+        },
+        {
+          "eventId": 1,
+          "entityId": 216,
+          "initialName": "(бот) Habib Adel",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Помощник гранатометчика",
+          "owner": 319
+        },
+        {
+          "eventId": 1,
+          "entityId": 217,
+          "initialName": "(бот) Amir Jawadi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Стрелок СВД",
+          "owner": 163
+        },
+        {
+          "eventId": 1,
+          "entityId": 218,
+          "initialName": "(бот) Hasib Zakhilwal",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Стрелок БТР-80",
+          "owner": 93
+        },
+        {
+          "eventId": 1,
+          "entityId": 219,
+          "initialName": "(бот) Amir Rahimi",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 2-6",
+          "slot": "Водитель БТР-80",
+          "owner": 220
+        },
+        {
+          "eventId": 1,
+          "entityId": 220,
+          "initialName": "(бот) Ismail Ahmed-Khan",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "Командир противотанкового отделения/старший оператор ПТРК",
+          "owner": 48
+        },
+        {
+          "eventId": 1,
+          "entityId": 221,
+          "initialName": "(бот) Jafar Ajani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "Оператор ПТРК",
+          "owner": 157
+        },
+        {
+          "eventId": 1,
+          "entityId": 222,
+          "initialName": "(бот) Idris Khara",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "Оператор ПТРК",
+          "owner": 138
+        },
+        {
+          "eventId": 1,
+          "entityId": 223,
+          "initialName": "(бот) Hussein Kushan",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "Старший оператор ПТРК",
+          "owner": 48
+        },
+        {
+          "eventId": 1,
+          "entityId": 224,
+          "initialName": "(бот) Ehsan Ajani",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "Оператор ПТРК",
+          "owner": 304
+        },
+        {
+          "eventId": 1,
+          "entityId": 225,
+          "initialName": "(бот) Jamal Bahadur",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-1",
+          "slot": "Оператор ПТРК",
+          "owner": 175
+        },
+        {
+          "eventId": 1,
+          "entityId": 226,
+          "initialName": "(бот) Basharat Kohzad",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Командир танка Т-72",
+          "owner": 109
+        },
+        {
+          "eventId": 1,
+          "entityId": 227,
+          "initialName": "(бот) Sami Aybak",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Наводчик-оператор Т-72",
+          "owner": 205
+        },
+        {
+          "eventId": 1,
+          "entityId": 228,
+          "initialName": "(бот) Hasib Khoram",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-2",
+          "slot": "Механик-водитель Т-72",
+          "owner": 293
+        },
+        {
+          "eventId": 1,
+          "entityId": 229,
+          "initialName": "(бот) Ali Amin",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Санинструктор",
+          "owner": 281
+        },
+        {
+          "eventId": 1,
+          "entityId": 230,
+          "initialName": "(бот) Jajil Bakhtari",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Санитар",
+          "owner": 282
+        },
+        {
+          "eventId": 1,
+          "entityId": 231,
+          "initialName": "(бот) Rahim Ahmed-Jan",
+          "unitClassname": "O_Survivor_F",
+          "sideId": 1,
+          "displayType": "Man",
+          "group": "Alpha 3-3",
+          "slot": "Санитар",
+          "owner": 273
+        },
+        {
+          "eventId": 2,
+          "entityId": 1,
+          "vehicleClassname": "B_UAV_02_dynamicLoadout_F",
+          "displayType": "Plane",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 2,
+          "vehicleClassname": "TMT_ACV300_E_M242",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 3,
+          "vehicleClassname": "TMT_ACV300_E_M242",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 4,
+          "vehicleClassname": "TMT_ACV300_E_M242",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 5,
+          "vehicleClassname": "TMT_ACV300_E_M242",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 6,
+          "vehicleClassname": "TMT_ACV300_E_M242",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 7,
+          "vehicleClassname": "TMT_ACV300_E_M242",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 8,
+          "vehicleClassname": "TMT_ACV300_E_Amb",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 9,
+          "vehicleClassname": "rhsusf_M1220_M153_M2_usarmy_wd",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 10,
+          "vehicleClassname": "rhsusf_M1220_M153_M2_usarmy_wd",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 11,
+          "vehicleClassname": "rhsusf_M1220_M153_M2_usarmy_wd",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 12,
+          "vehicleClassname": "mkk_leopard2a4",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 13,
+          "vehicleClassname": "mkk_leopard2a4",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 14,
+          "vehicleClassname": "rhsusf_m966_w",
+          "displayType": "Car",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 15,
+          "vehicleClassname": "RHS_M119_WD",
+          "displayType": "StaticWeapon",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 16,
+          "vehicleClassname": "DAR_MK23",
+          "displayType": "Car",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 17,
+          "vehicleClassname": "tu_btr80_nnvg_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 18,
+          "vehicleClassname": "tu_btr80_nnvg_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 19,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 20,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 21,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 22,
+          "vehicleClassname": "rhs_gaz66_vmf",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 23,
+          "vehicleClassname": "CUP_O_LR_Ambulance_TKA",
+          "displayType": "Car",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 24,
+          "vehicleClassname": "LOP_TKA_Ural_open",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 25,
+          "vehicleClassname": "LOP_TKA_Ural_open",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 26,
+          "vehicleClassname": "LOP_TKA_Ural_open",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 27,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 28,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 29,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 30,
+          "vehicleClassname": "rhs_btr80a_vmf",
+          "displayType": "APC",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 31,
+          "vehicleClassname": "LOP_TKA_Ural_open",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 32,
+          "vehicleClassname": "LOP_TKA_Ural_open",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 33,
+          "vehicleClassname": "LOP_TKA_Ural_open",
+          "displayType": "Truck",
+          "owner": 2
+        },
+        {
+          "eventId": 2,
+          "entityId": 34,
+          "vehicleClassname": "rhs_t72bc_tv",
+          "displayType": "Tank",
+          "owner": 2
+        },
+        {
+          "eventId": 3,
+          "entityId": 140,
+          "oldName": "(бот) Qasim Shah",
+          "newName": "[V]Maxwell",
+          "steamId64": "76561198002015615"
+        },
+        {
+          "eventId": 3,
+          "entityId": 141,
+          "oldName": "(бот) Azim Karizi",
+          "newName": "[DELTA]Savich",
+          "steamId64": "76561198889767792"
+        },
+        {
+          "eventId": 3,
+          "entityId": 142,
+          "oldName": "(бот) Habib Saikal",
+          "newName": "[DELTA]Shiva",
+          "steamId64": "76561198029029083"
+        },
+        {
+          "eventId": 3,
+          "entityId": 143,
+          "oldName": "(бот) Amir Anwari",
+          "newName": "[BTF]Zoro",
+          "steamId64": "76561198029345021"
+        },
+        {
+          "eventId": 3,
+          "entityId": 144,
+          "oldName": "(бот) Azim Ajani",
+          "newName": "[DELTA]Havoc",
+          "steamId64": "76561199119908613"
+        },
+        {
+          "eventId": 3,
+          "entityId": 145,
+          "oldName": "(бот) Qasim Kohzad",
+          "newName": "[DELTA]Mirrox",
+          "steamId64": "76561198124116730"
+        },
+        {
+          "eventId": 3,
+          "entityId": 146,
+          "oldName": "(бот) Sadat Gailani",
+          "newName": "[GNT]strangemen",
+          "steamId64": "76561198012014228"
+        },
+        {
+          "eventId": 3,
+          "entityId": 147,
+          "oldName": "(бот) Abdul-Wahhab Amani",
+          "newName": "[GNT]FasTuM",
+          "steamId64": "76561198026836430"
+        },
+        {
+          "eventId": 3,
+          "entityId": 148,
+          "oldName": "(бот) Mahmood Faruqi",
+          "newName": "[GNT]3y6acTuK",
+          "steamId64": "76561198320628619"
+        },
+        {
+          "eventId": 3,
+          "entityId": 149,
+          "oldName": "(бот) Abbas Jawadi",
+          "newName": "[GNT]Fanera",
+          "steamId64": "76561198088201079"
+        },
+        {
+          "eventId": 3,
+          "entityId": 150,
+          "oldName": "(бот) Amir Habibi",
+          "newName": "[GNT]Kukaraka",
+          "steamId64": "76561198085692931"
+        },
+        {
+          "eventId": 3,
+          "entityId": 151,
+          "oldName": "(бот) Jamal Mohammadi",
+          "newName": "[GNT]LorenZo",
+          "steamId64": "76561198038501236"
+        },
+        {
+          "eventId": 3,
+          "entityId": 152,
+          "oldName": "(бот) Abdullah Kakar",
+          "newName": "[GNT]Shuhart",
+          "steamId64": "76561198358071377"
+        },
+        {
+          "eventId": 3,
+          "entityId": 153,
+          "oldName": "(бот) Idris Khara",
+          "newName": "[GNT]sunshine",
+          "steamId64": "76561199583156010"
+        },
+        {
+          "eventId": 3,
+          "entityId": 154,
+          "oldName": "(бот) Ali Ahmed-Jan",
+          "newName": "[GNT]lich",
+          "steamId64": "76561198154577912"
+        },
+        {
+          "eventId": 3,
+          "entityId": 155,
+          "oldName": "(бот) Sibhatullah Tanwir",
+          "newName": "[SVG]Grytsenko",
+          "steamId64": "76561198347596321"
+        },
+        {
+          "eventId": 3,
+          "entityId": 156,
+          "oldName": "(бот) Latif Tanwir",
+          "newName": "[SVG]MaKc",
+          "steamId64": "76561198032856905"
+        },
+        {
+          "eventId": 3,
+          "entityId": 157,
+          "oldName": "(бот) Jafar Kakar",
+          "newName": "[SVG]Denwer",
+          "steamId64": "76561198117593729"
+        },
+        {
+          "eventId": 3,
+          "entityId": 158,
+          "oldName": "(бот) Aslan Khusraw",
+          "newName": "[CCO]Shisher",
+          "steamId64": "76561198264040800"
+        },
+        {
+          "eventId": 3,
+          "entityId": 159,
+          "oldName": "(бот) Bashir Anwari",
+          "newName": "[SVG]Khagenov",
+          "steamId64": "76561198053856886"
+        },
+        {
+          "eventId": 3,
+          "entityId": 160,
+          "oldName": "(бот) Jajil Takhtar",
+          "newName": "[V]zimchik",
+          "steamId64": "76561198336541972"
+        },
+        {
+          "eventId": 3,
+          "entityId": 161,
+          "oldName": "(бот) Kabir Wardak",
+          "newName": "[SVG]Aflower",
+          "steamId64": "76561198239637440"
+        },
+        {
+          "eventId": 3,
+          "entityId": 162,
+          "oldName": "(бот) Mahmood Gailani",
+          "newName": "[SVG]Parmezan",
+          "steamId64": "76561198049455507"
+        },
+        {
+          "eventId": 3,
+          "entityId": 163,
+          "oldName": "(бот) Jajil Jalali",
+          "newName": "[SVG]GARPUN",
+          "steamId64": "76561198363872810"
+        },
+        {
+          "eventId": 3,
+          "entityId": 164,
+          "oldName": "(бот) Abdul-Wahhab Kohzad",
+          "newName": "[Guard]Kogito",
+          "steamId64": "76561198353506920"
+        },
+        {
+          "eventId": 3,
+          "entityId": 165,
+          "oldName": "(бот) Karim Saikal",
+          "newName": "[Guard]Rulling",
+          "steamId64": "76561199080850208"
+        },
+        {
+          "eventId": 3,
+          "entityId": 166,
+          "oldName": "(бот) Ehsan Amani",
+          "newName": "[Guard]Dusty",
+          "steamId64": "76561198367736873"
+        },
+        {
+          "eventId": 3,
+          "entityId": 167,
+          "oldName": "(бот) Basharat Amani",
+          "newName": "[Guard]Ziba",
+          "steamId64": "76561197992901096"
+        },
+        {
+          "eventId": 3,
+          "entityId": 168,
+          "oldName": "(бот) Haikal Habibzai",
+          "newName": "[Guard]Amerald",
+          "steamId64": "76561198138087476"
+        },
+        {
+          "eventId": 3,
+          "entityId": 169,
+          "oldName": "(бот) Kabir Bakhtari",
+          "newName": "[Guard]Axel",
+          "steamId64": "76561199129383688"
+        },
+        {
+          "eventId": 3,
+          "entityId": 170,
+          "oldName": "(бот) Luqman Anwari",
+          "newName": "[Guard]Freon",
+          "steamId64": "76561198279405759"
+        },
+        {
+          "eventId": 3,
+          "entityId": 171,
+          "oldName": "(бот) Haikal Tanwir",
+          "newName": "[TAF]Glinopolk",
+          "steamId64": "76561199173279488"
+        },
+        {
+          "eventId": 3,
+          "entityId": 172,
+          "oldName": "(бот) Abdul-Wahhab Yusufzai",
+          "newName": "[Guard]Gudron",
+          "steamId64": "76561198019105306"
+        },
+        {
+          "eventId": 3,
+          "entityId": 173,
+          "oldName": "(бот) Akbar Karizi",
+          "newName": "[BTF]Bratok",
+          "steamId64": "76561199373047129"
+        },
+        {
+          "eventId": 3,
+          "entityId": 174,
+          "oldName": "(бот) Luqman Amin",
+          "newName": "[ARW]Voxa",
+          "steamId64": "76561198413471677"
+        },
+        {
+          "eventId": 3,
+          "entityId": 175,
+          "oldName": "(бот) Jamal Khoram",
+          "newName": "[ARW]prjnik",
+          "steamId64": "76561197996443080"
+        },
+        {
+          "eventId": 3,
+          "entityId": 176,
+          "oldName": "(бот) Adil Sangeen",
+          "newName": "[ARW]SpAm",
+          "steamId64": "76561198392606349"
+        },
+        {
+          "eventId": 3,
+          "entityId": 177,
+          "oldName": "(бот) Faisal Rahimi",
+          "newName": "[V]lihoy",
+          "steamId64": "76561198032455783"
+        },
+        {
+          "eventId": 3,
+          "entityId": 178,
+          "oldName": "(бот) Jamal Aybak",
+          "newName": "[ARW]mAko",
+          "steamId64": "76561198129448704"
+        },
+        {
+          "eventId": 3,
+          "entityId": 179,
+          "oldName": "(бот) Hafiz Hakimi",
+          "newName": "[V]Askari",
+          "steamId64": "76561198328269642"
+        },
+        {
+          "eventId": 3,
+          "entityId": 180,
+          "oldName": "(бот) Arif Aybak",
+          "newName": "[ARW]Famine",
+          "steamId64": "76561198092996126"
+        },
+        {
+          "eventId": 3,
+          "entityId": 181,
+          "oldName": "(бот) Ismail Kohzad",
+          "newName": "[ARW]Guba",
+          "steamId64": "76561198162642285"
+        },
+        {
+          "eventId": 3,
+          "entityId": 182,
+          "oldName": "(бот) Abdullah Amin",
+          "newName": "[ARW_c]Mavs",
+          "steamId64": "76561199071511387"
+        },
+        {
+          "eventId": 3,
+          "entityId": 183,
+          "oldName": "(бот) Hussein Mohammadi",
+          "newName": "[SIGMA]Laptan",
+          "steamId64": "76561198976009724"
+        },
+        {
+          "eventId": 3,
+          "entityId": 184,
+          "oldName": "(бот) Qasim Bakhtari",
+          "newName": "[SIGMA]Nail",
+          "steamId64": "76561198261842427"
+        },
+        {
+          "eventId": 3,
+          "entityId": 185,
+          "oldName": "(бот) Faisal Zamani",
+          "newName": "[SIGMA]German",
+          "steamId64": "76561199579521533"
+        },
+        {
+          "eventId": 3,
+          "entityId": 186,
+          "oldName": "(бот) Hussein Ahmed-Jan",
+          "newName": "[CCO]Minor",
+          "steamId64": "76561198084883800"
+        },
+        {
+          "eventId": 3,
+          "entityId": 187,
+          "oldName": "(бот) Hasib Tanwir",
+          "newName": "[SIGMA]bebrik",
+          "steamId64": "76561198387359162"
+        },
+        {
+          "eventId": 3,
+          "entityId": 188,
+          "oldName": "(бот) Jabr Yusufzai",
+          "newName": "[SIGMA_c]Salat",
+          "steamId64": "76561199023024978"
+        },
+        {
+          "eventId": 3,
+          "entityId": 189,
+          "oldName": "(бот) Ehsan Tanwir",
+          "newName": "[SIGMA]KeepOut",
+          "steamId64": "76561198195189937"
+        },
+        {
+          "eventId": 3,
+          "entityId": 190,
+          "oldName": "(бот) Abbas Zakhilwal",
+          "newName": "[SIGMA]Mebeeb",
+          "steamId64": "76561198077492208"
+        },
+        {
+          "eventId": 3,
+          "entityId": 191,
+          "oldName": "(бот) Luqman Amin",
+          "newName": "[CCO_c]Ketchup",
+          "steamId64": "76561198930502604"
+        },
+        {
+          "eventId": 3,
+          "entityId": 192,
+          "oldName": "(бот) Arif Takhtar",
+          "newName": "[DELTA]HardKil",
+          "steamId64": "76561198051339162"
+        },
+        {
+          "eventId": 3,
+          "entityId": 193,
+          "oldName": "(бот) Jafar Khalili",
+          "newName": "[DELTA]Miray",
+          "steamId64": "76561199213903141"
+        },
+        {
+          "eventId": 3,
+          "entityId": 194,
+          "oldName": "(бот) Umar Hakimi",
+          "newName": "[DELTA]soxer",
+          "steamId64": "76561198073885942"
+        },
+        {
+          "eventId": 3,
+          "entityId": 195,
+          "oldName": "(бот) Amir Spanta",
+          "newName": "[DELTA]Ramzec",
+          "steamId64": "76561198068973619"
+        },
+        {
+          "eventId": 3,
+          "entityId": 196,
+          "oldName": "(бот) Umar Khoram",
+          "newName": "[DELTA]Priest",
+          "steamId64": "76561198151902620"
+        },
+        {
+          "eventId": 3,
+          "entityId": 197,
+          "oldName": "(бот) Hasan Noori",
+          "newName": "[DELTA]Koreec",
+          "steamId64": "76561199106739118"
+        },
+        {
+          "eventId": 3,
+          "entityId": 198,
+          "oldName": "(бот) Hasib Karizi",
+          "newName": "[DELTA]Asriel",
+          "steamId64": "76561198079178663"
+        },
+        {
+          "eventId": 3,
+          "entityId": 199,
+          "oldName": "(бот) Jamal Khalili",
+          "newName": "[DELTA]Sirius",
+          "steamId64": "76561198263174861"
+        },
+        {
+          "eventId": 3,
+          "entityId": 201,
+          "oldName": "(бот) Khairullah Ajani",
+          "newName": "[V]alevol",
+          "steamId64": "76561198049676249"
+        },
+        {
+          "eventId": 3,
+          "entityId": 202,
+          "oldName": "(бот) Luqman Mohammadi",
+          "newName": "[CCO]StuG",
+          "steamId64": "76561198850244849"
+        },
+        {
+          "eventId": 3,
+          "entityId": 203,
+          "oldName": "(бот) Abdul-Aziz Bahadur",
+          "newName": "[CCO]Karkazi",
+          "steamId64": "76561199014416535"
+        },
+        {
+          "eventId": 3,
+          "entityId": 204,
+          "oldName": "(бот) Hasib Khoram",
+          "newName": "[CCO]Utya",
+          "steamId64": "76561198831676424"
+        },
+        {
+          "eventId": 3,
+          "entityId": 205,
+          "oldName": "(бот) Farid Ghafurzai",
+          "newName": "[SIGMA]Smex",
+          "steamId64": "76561198310205271"
+        },
+        {
+          "eventId": 3,
+          "entityId": 206,
+          "oldName": "(бот) Sibhatullah Gailani",
+          "newName": "[CCO]actibo",
+          "steamId64": "76561198410749542"
+        },
+        {
+          "eventId": 3,
+          "entityId": 207,
+          "oldName": "(бот) Abbas Zamani",
+          "newName": "[SIGMA]eich",
+          "steamId64": "76561199021385546"
+        },
+        {
+          "eventId": 3,
+          "entityId": 208,
+          "oldName": "(бот) Jafar Ajani",
+          "newName": "[CCO]Dezmos",
+          "steamId64": "76561198052476695"
+        },
+        {
+          "eventId": 3,
+          "entityId": 209,
+          "oldName": "(бот) Bashir Siddiqi",
+          "newName": "[CCO]Askelad",
+          "steamId64": "76561198843989235"
+        },
+        {
+          "eventId": 3,
+          "entityId": 210,
+          "oldName": "(бот) Farid Ghafurzai",
+          "newName": "[CCO]Wish",
+          "steamId64": "76561199840517682"
+        },
+        {
+          "eventId": 3,
+          "entityId": 211,
+          "oldName": "(бот) Umar Muhtaram",
+          "newName": "[TAF]Kamchatka",
+          "steamId64": "76561198810657627"
+        },
+        {
+          "eventId": 3,
+          "entityId": 212,
+          "oldName": "(бот) Idris Tanwir",
+          "newName": "[TAF]Argonak",
+          "steamId64": "76561198085235718"
+        },
+        {
+          "eventId": 3,
+          "entityId": 213,
+          "oldName": "(бот) Hussein Mohammadi",
+          "newName": "[TAF]Rimus",
+          "steamId64": "76561198125359865"
+        },
+        {
+          "eventId": 3,
+          "entityId": 214,
+          "oldName": "(бот) Abdul-Wahhab Bakhtari",
+          "newName": "[TAF]Busted",
+          "steamId64": "76561198253688587"
+        },
+        {
+          "eventId": 3,
+          "entityId": 215,
+          "oldName": "(бот) Abdul-Qadir Anwari",
+          "newName": "[TAF]Barmaley",
+          "steamId64": "76561198106434009"
+        },
+        {
+          "eventId": 3,
+          "entityId": 216,
+          "oldName": "(бот) Habib Adel",
+          "newName": "[TAF]Dog",
+          "steamId64": "76561198369729320"
+        },
+        {
+          "eventId": 3,
+          "entityId": 217,
+          "oldName": "(бот) Amir Jawadi",
+          "newName": "[TAF]Swift",
+          "steamId64": "76561199390088146"
+        },
+        {
+          "eventId": 3,
+          "entityId": 218,
+          "oldName": "(бот) Hasib Zakhilwal",
+          "newName": "[TAF]Storm",
+          "steamId64": "76561198946546483"
+        },
+        {
+          "eventId": 3,
+          "entityId": 219,
+          "oldName": "(бот) Amir Rahimi",
+          "newName": "[TAF_c]Autotune",
+          "steamId64": "76561199131449210"
+        },
+        {
+          "eventId": 3,
+          "entityId": 220,
+          "oldName": "(бот) Ismail Ahmed-Khan",
+          "newName": "[DELTA]BORDO",
+          "steamId64": "76561199614077405"
+        },
+        {
+          "eventId": 3,
+          "entityId": 221,
+          "oldName": "(бот) Jafar Ajani",
+          "newName": "[DELTA]Aurum",
+          "steamId64": "76561198417637562"
+        },
+        {
+          "eventId": 3,
+          "entityId": 222,
+          "oldName": "(бот) Idris Khara",
+          "newName": "[SIGMA]Maslina",
+          "steamId64": "76561198970953403"
+        },
+        {
+          "eventId": 3,
+          "entityId": 224,
+          "oldName": "(бот) Ehsan Ajani",
+          "newName": "[BTF]Indeec",
+          "steamId64": "76561198061806390"
+        },
+        {
+          "eventId": 3,
+          "entityId": 225,
+          "oldName": "(бот) Jamal Bahadur",
+          "newName": "[TAF]Steppe",
+          "steamId64": "76561198870541070"
+        },
+        {
+          "eventId": 3,
+          "entityId": 226,
+          "oldName": "(бот) Basharat Kohzad",
+          "newName": "[V]Zmei",
+          "steamId64": "76561198007962321"
+        },
+        {
+          "eventId": 3,
+          "entityId": 227,
+          "oldName": "(бот) Sami Aybak",
+          "newName": "[V]Wingman",
+          "steamId64": "76561198199387106"
+        },
+        {
+          "eventId": 3,
+          "entityId": 228,
+          "oldName": "(бот) Hasib Khoram",
+          "newName": "[V]Xasmeks",
+          "steamId64": "76561198056009490"
+        },
+        {
+          "eventId": 3,
+          "entityId": 229,
+          "oldName": "(бот) Ali Amin",
+          "newName": "[SVG]Barbudo",
+          "steamId64": "76561198232838912"
+        },
+        {
+          "eventId": 3,
+          "entityId": 230,
+          "oldName": "(бот) Jajil Bakhtari",
+          "newName": "[SIGMA]Vyatka",
+          "steamId64": "76561199121811984"
+        },
+        {
+          "eventId": 3,
+          "entityId": 231,
+          "oldName": "(бот) Rahim Ahmed-Jan",
+          "newName": "[V]Senpai",
+          "steamId64": "76561198162626164"
+        },
+        {
+          "eventId": 3,
+          "entityId": 35,
+          "oldName": "(бот) Samuel Griffiths",
+          "newName": "[HA]varga",
+          "steamId64": "76561198018104925"
+        },
+        {
+          "eventId": 3,
+          "entityId": 36,
+          "oldName": "(бот) Wallace Brown",
+          "newName": "[ODK]Burn",
+          "steamId64": "76561198081916793"
+        },
+        {
+          "eventId": 3,
+          "entityId": 37,
+          "oldName": "(бот) Montgomery Watson",
+          "newName": "[75th]texno",
+          "steamId64": "76561198003366490"
+        },
+        {
+          "eventId": 3,
+          "entityId": 38,
+          "oldName": "(бот) Owen Coburn",
+          "newName": "[ODK]AimFire",
+          "steamId64": "76561198071474785"
+        },
+        {
+          "eventId": 3,
+          "entityId": 39,
+          "oldName": "(бот) Henry Hall",
+          "newName": "[ODK]AleM",
+          "steamId64": "76561198089155633"
+        },
+        {
+          "eventId": 3,
+          "entityId": 40,
+          "oldName": "(бот) Thomas Spiegelman",
+          "newName": "[ODK]Carilan",
+          "steamId64": "76561198122311103"
+        },
+        {
+          "eventId": 3,
+          "entityId": 41,
+          "oldName": "(бот) William Burr",
+          "newName": "[ODK]Prakaznik",
+          "steamId64": "76561198175829085"
+        },
+        {
+          "eventId": 3,
+          "entityId": 42,
+          "oldName": "(бот) Thomas Hall",
+          "newName": "[ODK]Myrka",
+          "steamId64": "76561199581714446"
+        },
+        {
+          "eventId": 3,
+          "entityId": 43,
+          "oldName": "(бот) Chris Santorum",
+          "newName": "[75th]Hopeless",
+          "steamId64": "76561198019576091"
+        },
+        {
+          "eventId": 3,
+          "entityId": 44,
+          "oldName": "(бот) Quinton Morris",
+          "newName": "[75th]Lancelot",
+          "steamId64": "76561198193663431"
+        },
+        {
+          "eventId": 3,
+          "entityId": 45,
+          "oldName": "(бот) Jamie Wood",
+          "newName": "[75th]Darius",
+          "steamId64": "76561198338720105"
+        },
+        {
+          "eventId": 3,
+          "entityId": 46,
+          "oldName": "(бот) Spencer Conrad",
+          "newName": "[75th]rino",
+          "steamId64": "76561198080791376"
+        },
+        {
+          "eventId": 3,
+          "entityId": 47,
+          "oldName": "(бот) Thomas Wilson",
+          "newName": "[75th]AGR",
+          "steamId64": "76561197977171158"
+        },
+        {
+          "eventId": 3,
+          "entityId": 48,
+          "oldName": "(бот) Keith Reed",
+          "newName": "[75th]Sami",
+          "steamId64": "76561197983170553"
+        },
+        {
+          "eventId": 3,
+          "entityId": 49,
+          "oldName": "(бот) George Faulkner",
+          "newName": "[75th]LDim",
+          "steamId64": "76561198015976486"
+        },
+        {
+          "eventId": 3,
+          "entityId": 50,
+          "oldName": "(бот) Edward Bennett",
+          "newName": "[75th]Bazl",
+          "steamId64": "76561197963142497"
+        },
+        {
+          "eventId": 3,
+          "entityId": 52,
+          "oldName": "(бот) Reggie Johnson",
+          "newName": "[FOX]Horti",
+          "steamId64": "76561198831785702"
+        },
+        {
+          "eventId": 3,
+          "entityId": 53,
+          "oldName": "(бот) Greer Kelly",
+          "newName": "[FOX]fragment",
+          "steamId64": "76561198290907634"
+        },
+        {
+          "eventId": 3,
+          "entityId": 54,
+          "oldName": "(бот) Edward Hughes",
+          "newName": "[FOX]Sosed",
+          "steamId64": "76561198006507543"
+        },
+        {
+          "eventId": 3,
+          "entityId": 55,
+          "oldName": "(бот) Harvey Martin",
+          "newName": "[FOX]Beowulf",
+          "steamId64": "76561198125065639"
+        },
+        {
+          "eventId": 3,
+          "entityId": 56,
+          "oldName": "(бот) Harrison Jackson",
+          "newName": "(бот) [FOX]Artas",
+          "steamId64": ""
+        },
+        {
+          "eventId": 3,
+          "entityId": 57,
+          "oldName": "(бот) Charles Faulkner",
+          "newName": "[FOX]Kostrow",
+          "steamId64": "76561199273727487"
+        },
+        {
+          "eventId": 3,
+          "entityId": 58,
+          "oldName": "(бот) Cameron Wilson",
+          "newName": "[GROM]Ksandr",
+          "steamId64": "76561198806386740"
+        },
+        {
+          "eventId": 3,
+          "entityId": 59,
+          "oldName": "(бот) Jack Moore",
+          "newName": "[FOX]vispan",
+          "steamId64": "76561198126778706"
+        },
+        {
+          "eventId": 3,
+          "entityId": 60,
+          "oldName": "(бот) Daniel Williams",
+          "newName": "[FOX]shopik",
+          "steamId64": "76561199046003501"
+        },
+        {
+          "eventId": 3,
+          "entityId": 61,
+          "oldName": "(бот) Conor Abbey",
+          "newName": "[SPARTA]Kyko",
+          "steamId64": "76561198122542324"
+        },
+        {
+          "eventId": 3,
+          "entityId": 62,
+          "oldName": "(бот) George Harrison",
+          "newName": "[SPARTA]Snickers",
+          "steamId64": "76561198016354824"
+        },
+        {
+          "eventId": 3,
+          "entityId": 65,
+          "oldName": "(бот) Ashton Davis",
+          "newName": "[SPARTA]TeHeBou",
+          "steamId64": "76561198059333608"
+        },
+        {
+          "eventId": 3,
+          "entityId": 68,
+          "oldName": "(бот) Dylan Campbell",
+          "newName": "[SPARTA]Twister",
+          "steamId64": "76561198052042948"
+        },
+        {
+          "eventId": 3,
+          "entityId": 70,
+          "oldName": "(бот) Chad O'Brien",
+          "newName": "[MERCY]Tellus",
+          "steamId64": "76561198431932826"
+        },
+        {
+          "eventId": 3,
+          "entityId": 71,
+          "oldName": "(бот) Sykes King",
+          "newName": "[75th]Morpeh",
+          "steamId64": "76561198194458878"
+        },
+        {
+          "eventId": 3,
+          "entityId": 73,
+          "oldName": "(бот) Noah Johnson",
+          "newName": "[DER]Heathcliff",
+          "steamId64": "76561198112839361"
+        },
+        {
+          "eventId": 3,
+          "entityId": 74,
+          "oldName": "(бот) Jacob Johnson",
+          "newName": "[DER]Vaven",
+          "steamId64": "76561198869409018"
+        },
+        {
+          "eventId": 3,
+          "entityId": 75,
+          "oldName": "(бот) Ian Williams",
+          "newName": "[DER_c]Kapelnitsa",
+          "steamId64": "76561198067882297"
+        },
+        {
+          "eventId": 3,
+          "entityId": 76,
+          "oldName": "(бот) Matthew Blackburn",
+          "newName": "[DER]Jacvemes",
+          "steamId64": "76561198984477652"
+        },
+        {
+          "eventId": 3,
+          "entityId": 77,
+          "oldName": "(бот) Liam Clarke",
+          "newName": "[DER]Deskor",
+          "steamId64": "76561198144871794"
+        },
+        {
+          "eventId": 3,
+          "entityId": 78,
+          "oldName": "(бот) Harry Williams",
+          "newName": "[DER]Mitya",
+          "steamId64": "76561198084521123"
+        },
+        {
+          "eventId": 3,
+          "entityId": 79,
+          "oldName": "(бот) Lewis Martin",
+          "newName": "[DER]jolywitz",
+          "steamId64": "76561198878884523"
+        },
+        {
+          "eventId": 3,
+          "entityId": 80,
+          "oldName": "(бот) Danny Thomas",
+          "newName": "[DER_c]Ushmale",
+          "steamId64": "76561198006773725"
+        },
+        {
+          "eventId": 3,
+          "entityId": 82,
+          "oldName": "(бот) Terrence Thomson",
+          "newName": "[MERCY]Exni",
+          "steamId64": "76561198097785602"
+        },
+        {
+          "eventId": 3,
+          "entityId": 83,
+          "oldName": "(бот) Henry Robinson",
+          "newName": "(бот) [MERCY]Oddly",
+          "steamId64": ""
+        },
+        {
+          "eventId": 3,
+          "entityId": 84,
+          "oldName": "(бот) Samuel Abbey",
+          "newName": "[MERCY]TafaRi",
+          "steamId64": "76561198124947070"
+        },
+        {
+          "eventId": 3,
+          "entityId": 85,
+          "oldName": "(бот) Cameron Murphy",
+          "newName": "[MERCY]Freeman",
+          "steamId64": "76561198094266813"
+        },
+        {
+          "eventId": 3,
+          "entityId": 86,
+          "oldName": "(бот) David Newton",
+          "newName": "[MERCY]Kolovrat",
+          "steamId64": "76561198233924888"
+        },
+        {
+          "eventId": 3,
+          "entityId": 87,
+          "oldName": "(бот) Oscar Price",
+          "newName": "[MERCY]Adeptus",
+          "steamId64": "76561198184081645"
+        },
+        {
+          "eventId": 3,
+          "entityId": 88,
+          "oldName": "(бот) Toby Young",
+          "newName": "[MERCY]Hellion",
+          "steamId64": "76561199037523126"
+        },
+        {
+          "eventId": 3,
+          "entityId": 89,
+          "oldName": "(бот) Chris Phillips",
+          "newName": "[MERCY]Ondskan",
+          "steamId64": "76561198155835725"
+        },
+        {
+          "eventId": 3,
+          "entityId": 91,
+          "oldName": "(бот) Jake Robinson",
+          "newName": "[GROM]Proteo",
+          "steamId64": "76561198016152008"
+        },
+        {
+          "eventId": 3,
+          "entityId": 92,
+          "oldName": "(бот) Conor Lee",
+          "newName": "[ODK]Astronom",
+          "steamId64": "76561198091733303"
+        },
+        {
+          "eventId": 3,
+          "entityId": 93,
+          "oldName": "(бот) Brian Thomson",
+          "newName": "[ODK]Mossad",
+          "steamId64": "76561198066498131"
+        },
+        {
+          "eventId": 3,
+          "entityId": 94,
+          "oldName": "(бот) Thomas Warren",
+          "newName": "[ODK]Bulldozer",
+          "steamId64": "76561198020241057"
+        },
+        {
+          "eventId": 3,
+          "entityId": 95,
+          "oldName": "(бот) Ryan Reed",
+          "newName": "[VDV]PRIZRAK",
+          "steamId64": "76561198225646640"
+        },
+        {
+          "eventId": 3,
+          "entityId": 96,
+          "oldName": "(бот) Henry Martinez",
+          "newName": "[VDV]Beta",
+          "steamId64": "76561198165256794"
+        },
+        {
+          "eventId": 3,
+          "entityId": 97,
+          "oldName": "(бот) Ewan Newton",
+          "newName": "[VDV]Nikot1n",
+          "steamId64": "76561198070143989"
+        },
+        {
+          "eventId": 3,
+          "entityId": 98,
+          "oldName": "(бот) Owen Harrison",
+          "newName": "[VDV]Anglo",
+          "steamId64": "76561198186732965"
+        },
+        {
+          "eventId": 3,
+          "entityId": 99,
+          "oldName": "(бот) Harrison Newton",
+          "newName": "[VDV]Dornan",
+          "steamId64": "76561198098197195"
+        },
+        {
+          "eventId": 3,
+          "entityId": 100,
+          "oldName": "(бот) Oscar O'Connor",
+          "newName": "[VDV]Gotfrid",
+          "steamId64": "76561197995967786"
+        },
+        {
+          "eventId": 3,
+          "entityId": 103,
+          "oldName": "(бот) Andy Thomson",
+          "newName": "[VDV]Elbrus",
+          "steamId64": "76561198030544357"
+        },
+        {
+          "eventId": 3,
+          "entityId": 104,
+          "oldName": "(бот) George Taylor",
+          "newName": "[TMR]Zhendos",
+          "steamId64": "76561198019110632"
+        },
+        {
+          "eventId": 3,
+          "entityId": 105,
+          "oldName": "(бот) Sykes Taylor",
+          "newName": "[TMR]Kuriain",
+          "steamId64": "76561198121303087"
+        },
+        {
+          "eventId": 3,
+          "entityId": 106,
+          "oldName": "(бот) Brian Conrad",
+          "newName": "Putnik",
+          "steamId64": "76561198141730907"
+        },
+        {
+          "eventId": 3,
+          "entityId": 107,
+          "oldName": "(бот) Alexander Evans",
+          "newName": "[ODK]Vaha",
+          "steamId64": "76561197982055393"
+        },
+        {
+          "eventId": 3,
+          "entityId": 108,
+          "oldName": "(бот) Dixon Abbey",
+          "newName": "[GROM_c]Budulai",
+          "steamId64": "76561198199830519"
+        },
+        {
+          "eventId": 3,
+          "entityId": 109,
+          "oldName": "(бот) Tyler Walsh",
+          "newName": "[TMR]Nitro_N",
+          "steamId64": "76561198013442974"
+        },
+        {
+          "eventId": 3,
+          "entityId": 111,
+          "oldName": "(бот) Jake Ryan",
+          "newName": "[GROM]Homyak",
+          "steamId64": "76561198072720269"
+        },
+        {
+          "eventId": 3,
+          "entityId": 112,
+          "oldName": "(бот) Jamie Thomson",
+          "newName": "[GROM_c]kanistra",
+          "steamId64": "76561199101260200"
+        },
+        {
+          "eventId": 3,
+          "entityId": 113,
+          "oldName": "(бот) Ben Evans",
+          "newName": "[HA]Aleh",
+          "steamId64": "76561198038773855"
+        },
+        {
+          "eventId": 3,
+          "entityId": 114,
+          "oldName": "(бот) Jacob Campbell",
+          "newName": "[HA]BEREG",
+          "steamId64": "76561198044542690"
+        },
+        {
+          "eventId": 3,
+          "entityId": 115,
+          "oldName": "(бот) Nathan Conrad",
+          "newName": "[HA]Che",
+          "steamId64": "76561198125880499"
+        },
+        {
+          "eventId": 3,
+          "entityId": 116,
+          "oldName": "(бот) Cameron Taylor",
+          "newName": "Porolon",
+          "steamId64": "76561198079241739"
+        },
+        {
+          "eventId": 3,
+          "entityId": 118,
+          "oldName": "(бот) William Brown",
+          "newName": "[FUNT]Kytym",
+          "steamId64": "76561198167191334"
+        },
+        {
+          "eventId": 3,
+          "entityId": 119,
+          "oldName": "(бот) David Walker",
+          "newName": "[FUNT]Evcalipt",
+          "steamId64": "76561198040909273"
+        },
+        {
+          "eventId": 3,
+          "entityId": 121,
+          "oldName": "(бот) Ben Reed",
+          "newName": "[GROM]Marsh",
+          "steamId64": "76561198032660519"
+        },
+        {
+          "eventId": 3,
+          "entityId": 122,
+          "oldName": "(бот) Ryan Johnson",
+          "newName": "[HA]Gurian",
+          "steamId64": "76561198272772101"
+        },
+        {
+          "eventId": 3,
+          "entityId": 125,
+          "oldName": "(бот) Shawn Taylor",
+          "newName": "[VDV]Mahon",
+          "steamId64": "76561198061232427"
+        },
+        {
+          "eventId": 3,
+          "entityId": 127,
+          "oldName": "(бот) George Dayton",
+          "newName": "[VDV]Soleanova",
+          "steamId64": "76561198129035922"
+        },
+        {
+          "eventId": 3,
+          "entityId": 128,
+          "oldName": "(бот) Harry Dorgan",
+          "newName": "[VDV]Rouch",
+          "steamId64": "76561198376947651"
+        },
+        {
+          "eventId": 3,
+          "entityId": 129,
+          "oldName": "(бот) Jacob Nelson",
+          "newName": "[HA]Luminatus",
+          "steamId64": "76561197986250817"
+        },
+        {
+          "eventId": 3,
+          "entityId": 130,
+          "oldName": "(бот) Connor Johnson",
+          "newName": "[HA]Slayer",
+          "steamId64": "76561198042078222"
+        },
+        {
+          "eventId": 3,
+          "entityId": 131,
+          "oldName": "(бот) Dwan Evans",
+          "newName": "[HA]Kykyryza",
+          "steamId64": "76561198417762085"
+        },
+        {
+          "eventId": 3,
+          "entityId": 132,
+          "oldName": "(бот) Callum Davies",
+          "newName": "[HA]bulybuly",
+          "steamId64": "76561198022416631"
+        },
+        {
+          "eventId": 3,
+          "entityId": 133,
+          "oldName": "(бот) Rhys Roberts",
+          "newName": "[DER]Conway",
+          "steamId64": "76561198943747564"
+        },
+        {
+          "eventId": 3,
+          "entityId": 134,
+          "oldName": "(бот) Jake Rollins",
+          "newName": "[75th]Jal",
+          "steamId64": "76561198090985557"
+        },
+        {
+          "eventId": 3,
+          "entityId": 135,
+          "oldName": "(бот) James Hall",
+          "newName": "Kramola",
+          "steamId64": "76561199641536299"
+        },
+        {
+          "eventId": 3,
+          "entityId": 136,
+          "oldName": "(бот) Harry Davis",
+          "newName": "[DER]Delioro",
+          "steamId64": "76561198177649542"
+        },
+        {
+          "eventId": 3,
+          "entityId": 137,
+          "oldName": "(бот) Harrison Clark",
+          "newName": "[DER]Shinko",
+          "steamId64": "76561198125142398"
+        }
+      ]
+    }
+  ]
+}

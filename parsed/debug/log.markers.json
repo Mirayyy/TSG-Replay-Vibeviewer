@@ -1,0 +1,270 @@
+{
+  "headerMarkers": [
+    {
+      "markerId": "min_2",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Cross",
+      "color": "ColorBlack",
+      "position": {
+        "x": 1512.23,
+        "y": 17734.4,
+        "z": 0
+      },
+      "size": {
+        "x": 1498.69,
+        "y": 2768.53
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "min_1",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Cross",
+      "color": "ColorBlack",
+      "position": {
+        "x": 9509.32,
+        "y": 17884.3,
+        "z": 0
+      },
+      "size": {
+        "x": 1498.69,
+        "y": 2704.57
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "marker_2",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "DiagGrid",
+      "color": "ColorBrown",
+      "position": {
+        "x": 4610.68,
+        "y": 14551.3,
+        "z": 0
+      },
+      "size": {
+        "x": 6343.66,
+        "y": 147.349
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "marker_3",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "DiagGrid",
+      "color": "ColorBrown",
+      "position": {
+        "x": 10820.4,
+        "y": 17465.5,
+        "z": 0
+      },
+      "size": {
+        "x": 195.619,
+        "y": 3286.01
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "blue_freez",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Solid",
+      "color": "ColorGreen",
+      "position": {
+        "x": 5445.59,
+        "y": 11171.2,
+        "z": 0
+      },
+      "size": {
+        "x": 5389.73,
+        "y": 1114.03
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 0
+    },
+    {
+      "markerId": "red_freez",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Solid",
+      "color": "ColorGreen",
+      "position": {
+        "x": 5522.71,
+        "y": 17933,
+        "z": 0
+      },
+      "size": {
+        "x": 2497.32,
+        "y": 2500.19
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 0
+    },
+    {
+      "markerId": "markerFuel",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Solid",
+      "color": "ColorWhite",
+      "position": {
+        "x": 11479.4,
+        "y": 2374.08,
+        "z": 0
+      },
+      "size": {
+        "x": 40,
+        "y": 29.6939
+      },
+      "dir": 231.296,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "trg1",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Grid",
+      "color": "ColorOrange",
+      "position": {
+        "x": 6470.29,
+        "y": 16435.6,
+        "z": 0
+      },
+      "size": {
+        "x": 11.235,
+        "y": 11.106
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "trg2",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Grid",
+      "color": "ColorOrange",
+      "position": {
+        "x": 4706.89,
+        "y": 16324.9,
+        "z": 0
+      },
+      "size": {
+        "x": 16.9925,
+        "y": 11.852
+      },
+      "dir": 322.043,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "trg3",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Grid",
+      "color": "ColorOrange",
+      "position": {
+        "x": 4989.84,
+        "y": 17505,
+        "z": 0
+      },
+      "size": {
+        "x": 33.403,
+        "y": 24.832
+      },
+      "dir": 19.062,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "no_dig_1",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Border",
+      "color": "ColorRed",
+      "position": {
+        "x": 6470.35,
+        "y": 16436.6,
+        "z": 0
+      },
+      "size": {
+        "x": 19.102,
+        "y": 20.205
+      },
+      "dir": 0,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "no_dig_2",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Border",
+      "color": "ColorRed",
+      "position": {
+        "x": 4702.65,
+        "y": 16322.2,
+        "z": 0
+      },
+      "size": {
+        "x": 19.102,
+        "y": 20.205
+      },
+      "dir": 323.516,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "no_dig_3",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Border",
+      "color": "ColorRed",
+      "position": {
+        "x": 4997.43,
+        "y": 17485,
+        "z": 0
+      },
+      "size": {
+        "x": 104.264,
+        "y": 94.2631
+      },
+      "dir": 57.9495,
+      "text": "",
+      "alpha": 1
+    },
+    {
+      "markerId": "no_dig_4",
+      "shape": "RECTANGLE",
+      "icon": "",
+      "brush": "Border",
+      "color": "ColorRed",
+      "position": {
+        "x": 6478.51,
+        "y": 16435.8,
+        "z": 0
+      },
+      "size": {
+        "x": 19.102,
+        "y": 20.205
+      },
+      "dir": 4.83278,
+      "text": "",
+      "alpha": 1
+    }
+  ]
+}
