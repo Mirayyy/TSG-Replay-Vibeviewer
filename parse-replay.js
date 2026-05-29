@@ -228,6 +228,7 @@ function normalizeReplay(root, debug) {
 
   const header = normalizeHeader(headerRaw, debug);
   const framesRaw = root.slice(1);
+  const formatHints = detectReplayFormat(framesRaw);
   const frames = [];
   const initFrames = [];
   const mainFrames = [];
@@ -261,7 +262,7 @@ function normalizeReplay(root, debug) {
 
     const normalizedEvents = eventsRaw
       .map((eventRaw, eventIndex) =>
-        normalizeEvent(eventRaw, frameIndex, eventIndex, timeSec, debug),
+        normalizeEvent(eventRaw, frameIndex, eventIndex, timeSec, formatHints, debug),
       )
       .filter(Boolean);
 
@@ -307,6 +308,7 @@ function normalizeReplay(root, debug) {
   const lastFrame = frames[frames.length - 1] || null;
 
   debug.stats = {
+    formatHints,
     frameCount: frames.length,
     eventCount: totalEvents,
     initEventCount: initFrames.reduce((sum, frame) => sum + frame.events.length, 0),
@@ -361,7 +363,113 @@ function normalizeHeader(headerRaw, debug) {
   };
 }
 
-function normalizeEvent(eventRaw, frameIndex, eventIndex, timeSec, debug) {
+function detectReplayFormat(framesRaw) {
+  const hints = {
+    vehicleRegistrationSchema: "legacy",
+    combatEventSchema: "unknown",
+  };
+
+  let sawLegacyKillEvent = false;
+  let sawExpandedKillEvent = false;
+  let sawExpandedVehicleRegistration = false;
+
+  for (const frameRaw of framesRaw) {
+    if (!Array.isArray(frameRaw) || !Array.isArray(frameRaw[1])) {
+      continue;
+    }
+
+    for (const eventRaw of frameRaw[1]) {
+      if (!Array.isArray(eventRaw) || eventRaw.length === 0) {
+        continue;
+      }
+
+      const eventId = asNumber(eventRaw[0]);
+      if (eventId === 2 && eventRaw.length >= 6) {
+        sawExpandedVehicleRegistration = true;
+      } else if (eventId === 4) {
+        if (eventRaw.length >= 8) {
+          sawExpandedKillEvent = true;
+        } else if (eventRaw.length >= 7) {
+          sawLegacyKillEvent = true;
+        }
+      }
+    }
+  }
+
+  if (sawExpandedVehicleRegistration) {
+    hints.vehicleRegistrationSchema = "expanded";
+  }
+
+  if (sawExpandedKillEvent) {
+    hints.combatEventSchema = "expanded";
+  } else if (sawLegacyKillEvent) {
+    hints.combatEventSchema = "legacy";
+  } else if (sawExpandedVehicleRegistration) {
+    hints.combatEventSchema = "expanded";
+  }
+
+  return hints;
+}
+
+function looksLikeWeaponClassname(value) {
+  if (typeof value !== "string") {
+    return false;
+  }
+
+  const lower = value.trim().toLowerCase();
+  if (!lower) {
+    return false;
+  }
+
+  return (
+    lower.includes("_weap_") ||
+    lower.startsWith("arifle_") ||
+    lower.startsWith("srifle_") ||
+    lower.startsWith("smg_") ||
+    lower.startsWith("lmg_") ||
+    lower.startsWith("mmg_") ||
+    lower.startsWith("hgun_") ||
+    lower.startsWith("launch_") ||
+    lower.includes("cannon") ||
+    lower.includes("turret")
+  );
+}
+
+function looksLikeMagazineClassname(value) {
+  if (typeof value !== "string") {
+    return false;
+  }
+
+  const lower = value.trim().toLowerCase();
+  if (!lower) {
+    return false;
+  }
+
+  return (
+    lower.includes("rnd") ||
+    lower.includes("mag") ||
+    lower.includes("belt") ||
+    lower.includes("shell") ||
+    lower.includes("rocket") ||
+    lower.includes("missile") ||
+    lower.includes("grenade")
+  );
+}
+
+function shouldUseExpandedHitSchema(eventRaw, formatHints) {
+  if (formatHints.combatEventSchema === "expanded") {
+    return true;
+  }
+
+  if (formatHints.combatEventSchema === "legacy") {
+    return false;
+  }
+
+  const candidate = eventRaw[5];
+  return looksLikeWeaponClassname(candidate) && !looksLikeMagazineClassname(candidate);
+}
+
+function normalizeEvent(eventRaw, frameIndex, eventIndex, timeSec, formatHints, debug) {
   if (!Array.isArray(eventRaw) || eventRaw.length === 0) {
     debug.validation.push({
       level: "warning",
@@ -394,9 +502,20 @@ function normalizeEvent(eventRaw, frameIndex, eventIndex, timeSec, debug) {
         owner: eventRaw[8] ?? null,
       };
     case 2:
+      if (formatHints.vehicleRegistrationSchema === "expanded" && eventRaw.length >= 6) {
+        return {
+          ...base,
+          entityId: eventRaw[1] ?? null,
+          vehicleName: eventRaw[2] ?? null,
+          vehicleClassname: eventRaw[3] ?? null,
+          displayType: eventRaw[4] ?? null,
+          owner: eventRaw[5] ?? null,
+        };
+      }
       return {
         ...base,
         entityId: eventRaw[1] ?? null,
+        vehicleName: null,
         vehicleClassname: eventRaw[2] ?? null,
         displayType: eventRaw[3] ?? null,
         owner: eventRaw[4] ?? null,
@@ -410,22 +529,54 @@ function normalizeEvent(eventRaw, frameIndex, eventIndex, timeSec, debug) {
         steamId64: eventRaw[4] ?? null,
       };
     case 4:
+      if (formatHints.combatEventSchema === "expanded" && eventRaw.length >= 8) {
+        return {
+          ...base,
+          eventTime: asNumber(eventRaw[1]),
+          killerId: eventRaw[2] ?? null,
+          victimId: eventRaw[3] ?? null,
+          weapon: eventRaw[4] ?? null,
+          weaponClassname: eventRaw[5] ?? null,
+          ammoClass: eventRaw[6] ?? null,
+          magazine: null,
+          distance: asNumber(eventRaw[7]),
+        };
+      }
       return {
         ...base,
         eventTime: asNumber(eventRaw[1]),
         killerId: eventRaw[2] ?? null,
         victimId: eventRaw[3] ?? null,
         weapon: eventRaw[4] ?? null,
+        weaponClassname: null,
+        ammoClass: null,
         magazine: eventRaw[5] ?? null,
         distance: asNumber(eventRaw[6]),
       };
     case 5:
+      if (eventRaw.length >= 11 && shouldUseExpandedHitSchema(eventRaw, formatHints)) {
+        return {
+          ...base,
+          eventTime: asNumber(eventRaw[1]),
+          sourceId: eventRaw[2] ?? null,
+          targetId: eventRaw[3] ?? null,
+          weapon: eventRaw[4] ?? null,
+          weaponClassname: eventRaw[5] ?? null,
+          magazine: null,
+          distance: asNumber(eventRaw[6]),
+          value: asNumber(eventRaw[7]),
+          isUnconscious: eventRaw[8] ?? null,
+          damageSource: eventRaw[9] ?? null,
+          resolvedSourceId: eventRaw[10] ?? null,
+        };
+      }
       return {
         ...base,
         eventTime: asNumber(eventRaw[1]),
         sourceId: eventRaw[2] ?? null,
         targetId: eventRaw[3] ?? null,
         weapon: eventRaw[4] ?? null,
+        weaponClassname: null,
         magazine: eventRaw[5] ?? null,
         distance: asNumber(eventRaw[6]),
         value: asNumber(eventRaw[7]),

@@ -454,12 +454,27 @@ frame[2...] = состояния объектов
 
 ## 13. Event 2 — регистрация техники
 
-Формат:
+Поддерживаются два совместимых формата.
+
+Legacy:
 
 ```json
 [
   2,
   entityId,
+  vehicleClassname,
+  vehicleType,
+  owner
+]
+```
+
+Expanded:
+
+```json
+[
+  2,
+  entityId,
+  vehicleName,
   vehicleClassname,
   vehicleType,
   owner
@@ -472,9 +487,10 @@ frame[2...] = состояния объектов
 |---:|---|---|
 | `0` | `eventId` | Всегда `2` |
 | `1` | `entityId` | ID техники |
-| `2` | `vehicleClassname` | Classname техники |
-| `3` | `displayType` | Тип иконки в реплее |
-| `4` | `owner` | Сетевой владелец объекта |
+| `2` | `vehicleClassname` или `vehicleName` | В legacy это classname техники, в expanded это отображаемое имя |
+| `3` | `displayType` или `vehicleClassname` | В legacy это тип иконки, в expanded это classname техники |
+| `4` | `owner` или `displayType` | В legacy это владелец, в expanded это тип иконки |
+| `5` | `owner` | Только в expanded: сетевой владелец объекта |
 
 Пример:
 
@@ -482,6 +498,7 @@ frame[2...] = состояния объектов
 [
   2,
   301,
+  "M2A3 Bradley",
   "B_MRAP_01_F",
   "car",
   "BLUFOR"
@@ -538,7 +555,9 @@ frame[2...] = состояния объектов
 
 ## 15. Event 4 — убийство
 
-Формат:
+Поддерживаются два совместимых формата.
+
+Legacy:
 
 ```json
 [
@@ -552,6 +571,21 @@ frame[2...] = состояния объектов
 ]
 ```
 
+Expanded:
+
+```json
+[
+  4,
+  eventTime,
+  killerId,
+  victimId,
+  weapon,
+  weaponClassname,
+  ammoClass,
+  distance
+]
+```
+
 Поля:
 
 | Индекс | Поле | Описание |
@@ -561,8 +595,9 @@ frame[2...] = состояния объектов
 | `2` | `killerId` | ID убийцы |
 | `3` | `victimId` | ID жертвы |
 | `4` | `weapon` | Оружие |
-| `5` | `magazine` | Магазин/боеприпас |
-| `6` | `distance` | Дистанция |
+| `5` | `magazine` или `weaponClassname` | В legacy это магазин/боеприпас, в expanded это classname оружия |
+| `6` | `distance` или `ammoClass` | В legacy это дистанция, в expanded это classname боеприпаса |
+| `7` | `distance` | Только в expanded: дистанция |
 
 Пример:
 
@@ -572,8 +607,9 @@ frame[2...] = состояния объектов
   423.6,
   101,
   205,
+  "AK-74M",
   "rhs_weap_ak74m",
-  "rhs_30Rnd_545x39_7N10_AK",
+  "rhs_B_545x39_7N10_Ball",
   83.4
 ]
 ```
@@ -587,7 +623,9 @@ frame[2...] = состояния объектов
 
 ## 16. Event 5 — попадание / урон
 
-Формат:
+Поддерживаются два совместимых формата.
+
+Legacy:
 
 ```json
 [
@@ -605,6 +643,24 @@ frame[2...] = состояния объектов
 ]
 ```
 
+Expanded:
+
+```json
+[
+  5,
+  eventTime,
+  sourceId,
+  targetId,
+  weapon,
+  weaponClassname,
+  distance,
+  value,
+  isUnconscious,
+  damageSource,
+  resolvedSourceId
+]
+```
+
 Поля:
 
 | Индекс | Поле | Описание |
@@ -614,12 +670,12 @@ frame[2...] = состояния объектов
 | `2` | `sourceId` | ID атакующего или источника действия |
 | `3` | `targetId` | ID цели |
 | `4` | `weapon` | Оружие |
-| `5` | `magazine` | Магазин/боеприпас |
+| `5` | `magazine` или `weaponClassname` | В legacy это магазин/боеприпас, в expanded это classname оружия |
 | `6` | `distance` | Дистанция |
 | `7` | `value` | Значение урона или эффекта |
 | `8` | `isUnconscious` | Признак бессознательного состояния цели |
 | `9` | `damageSource` | Причина урона или classname боеприпаса |
-| `10` | `resolvedSourceId` | Привязанный к sourceId entity, обычно стрелоке техники или наоборот |
+| `10` | `resolvedSourceId` | Привязанный к sourceId entity, обычно стрелок техники или наоборот |
 
 Пример:
 
@@ -629,8 +685,8 @@ frame[2...] = состояния объектов
   418.2,
   101,
   205,
+  "AK-74M",
   "rhs_weap_ak74m",
-  "rhs_30Rnd_545x39_7N10_AK",
   80.1,
   0.35,
   false,
@@ -1359,10 +1415,10 @@ event[0] = eventId
 |---:|---|---|
 | `0` | Сообщение | `[0, message]` |
 | `1` | Регистрация юнита | `[1, entityId, initialName, unitClassname, sideId, unitType, group, slot, owner]` |
-| `2` | Регистрация техники | `[2, entityId, vehicleClassname, vehicleType, owner]` |
+| `2` | Регистрация техники | Legacy: `[2, entityId, vehicleClassname, vehicleType, owner]`; Expanded: `[2, entityId, vehicleName, vehicleClassname, vehicleType, owner]` |
 | `3` | Изменение имени / SteamID | `[3, entityId, oldName, newName, steamId64]` |
-| `4` | Убийство | `[4, eventTime, killerId, victimId, weapon, magazine, distance]` |
-| `5` | Попадание / урон | `[5, eventTime, actorEntityId, targetId, weapon, magazine, distance, value, isUnconscientious, reasonOrAmmoClass, resolvedSourceEntityId]` |
+| `4` | Убийство | Legacy: `[4, eventTime, killerId, victimId, weapon, magazine, distance]`; Expanded: `[4, eventTime, killerId, victimId, weapon, weaponClassname, ammoClass, distance]` |
+| `5` | Попадание / урон | Legacy: `[5, eventTime, actorEntityId, targetId, weapon, magazine, distance, value, isUnconscientious, reasonOrAmmoClass, resolvedSourceEntityId]`; Expanded: `[5, eventTime, actorEntityId, targetId, weapon, weaponClassname, distance, value, isUnconscientious, reasonOrAmmoClass, resolvedSourceEntityId]` |
 | `6` | Маркер | `[6, reservedArray, marker]` |
 | `7` | Действие / статус | `[7, eventTime, sourceId, targetId, action, value, isUnconscientious, isPlayer]` |
 | другое | Неизвестное событие | `[eventId, ...values]` |

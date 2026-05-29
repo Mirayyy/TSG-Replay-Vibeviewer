@@ -1,0 +1,8 @@
+tmp-serve-out.txt
+tmp-serve-err.txt
+node_modules/
+.DS_Store
+Thumbs.db
+raw/
+parsed/
+normalized/

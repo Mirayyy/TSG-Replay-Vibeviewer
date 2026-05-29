@@ -305,6 +305,10 @@ function processParsedEvent(frame, event, eventIndex, runtime, debug) {
       return [
         buildRawEvent(frame, eventIndex, "vehicleInitialized", {
           entityId: event.entityId ?? null,
+          vehicleName: event.vehicleName ?? null,
+          vehicleClassname: event.vehicleClassname ?? null,
+          displayType: event.displayType ?? null,
+          owner: event.owner ?? null,
         }),
       ];
     case 3:
@@ -549,6 +553,7 @@ function registerVehicleEntity(event, frameIndex, runtime) {
   runtime.entities.set(entityId, {
     entityId,
     kind: classifyVehicleKind(event.displayType),
+    name: event.vehicleName ?? null,
     className: event.vehicleClassname ?? null,
     displayType: event.displayType ?? null,
     sideId: null,
@@ -762,6 +767,8 @@ function normalizeKillEvent(frame, event, eventIndex, runtime) {
     victimUnitSessionId: victimRef.unitSessionId,
     victimAttribution: victimRef.attribution,
     weapon: event.weapon ?? null,
+    weaponClassname: event.weaponClassname ?? null,
+    ammoClass: event.ammoClass ?? null,
     magazine: event.magazine ?? null,
     distance: event.distance ?? null,
   });
@@ -797,6 +804,7 @@ function normalizeHitEvent(frame, event, eventIndex, runtime) {
     targetUnitSessionId: targetRef.unitSessionId,
     targetAttribution: targetRef.attribution,
     weapon: event.weapon ?? null,
+    weaponClassname: event.weaponClassname ?? null,
     magazine: event.magazine ?? null,
     distance: event.distance ?? null,
     value: event.value ?? null,

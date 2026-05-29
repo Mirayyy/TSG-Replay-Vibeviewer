@@ -661,132 +661,75 @@ Role-based fallback вида:
 - direct truth можно считать `confirmed`;
 - любой smart inference должен оставаться `anomalous` и `statsCountable: false`, пока вы это отдельно не утвердите.
 
-Используется, когда игрок занял конкретный `unit entity`.
+## 16. Accepted architectural decisions
 
-Это обычно соответствует:
+Этот раздел фиксирует уже принятые решения по следующей итерации `normalized`.
 
-- первому занятию слота;
-- подтверждённому назначению игрока на юнит;
-- входу игрока на новый `entityId`.
+Важно:
 
-### 8.3. `playerConnectionChanged`
+- это не значит, что всё ниже уже полностью реализовано в коде;
+- это целевое направление для рефакторинга;
+- при review нужно сравнивать текущую реализацию именно с этими решениями.
 
-Описывает только сетевое состояние игрока:
+### 16.1. One `playerSession` per player per mission
 
-- `connected`;
-- `disconnected`.
+Принято решение:
 
-Это событие не должно само по себе означать ownership.
+- один `playerSession` на одного игрока в рамках одной миссии;
+- внутри него может быть много `unitSessions`;
+- `playerSession` не дробится на reconnect/disconnect episodes.
 
-### 8.4. `playerSwitchedEntity`
+Следствие:
 
-Описывает факт, что игрок прекратил владеть одним `entityId` и начал владеть другим.
+- текущая модель `ensurePlayerSession(playerId)` соответствует целевому направлению;
+- это не временная эвристика, а принятый контракт.
 
-Это useful normalized-event, даже если в raw он не выражен напрямую.
+### 16.2. Move anomalous inference behind an audit/review layer
 
-### 8.5. `entityDespawned`
+Принято решение:
 
-Описывает исчезновение или закрытие `entity`.
+- anomaly/review logic должна жить за audit/review boundary;
+- replay-visible facts остаются в основном truth layer;
+- smart inference не должен разрастаться прямо внутри боевых truth-событий сильнее, чем это необходимо.
 
-Полезно как canonical факт, если:
+Практический смысл:
 
-- юнит исчез;
-- техника удалена;
-- объект больше не существует в мире.
+- `reviewCases` и подобные сущности должны рассматриваться как отдельный review layer;
+- inferred attribution лучше мыслить как review/audit material, а не как такую же truth, как direct confirmed attribution;
+- при следующем рефакторинге нужно решить, какие поля оставить в основном event, а какие вынести в audit representation.
 
-## 9. Аномальные случаи и review
+Текущее состояние:
 
-Если replay показывает событие, но identity игрока не подтверждена, `normalized` не должен удалять такой факт.
+- сейчас anomalous inferred attribution уже сохраняется прямо в combat events;
+- это допустимо как переходное решение;
+- но это не конечная архитектура.
 
-Для этого нужен top-level слой `reviewCases`.
+### 16.3. Delta states are acceptable
 
-Пример случая:
+Принято решение:
 
-- пришёл `identityChanged`;
-- `steamId64` пустой;
-- бот не исчез;
-- позже бот убит или сам кого-то убивает.
+- можно переходить к delta states, если это даёт выгоду;
+- но каждый фактический state change обязан быть сохранён;
+- неважно, насколько change "важный" или "неважный" с точки зрения UI.
 
-Тогда:
+Это означает:
 
-- событие `identityChanged` сохраняется;
-- создаётся `reviewCase`;
-- боевые события получают attribution со статусом:
-  - `statsCountable: false`;
-  - `reviewCaseId`.
+- state stream может быть sparse;
+- но он не может терять изменения только потому, что они считаются малозначимыми;
+- viewer/replay reconstruction обязаны уметь собирать актуальное состояние из последовательности изменений.
 
-Это позволяет:
+Минимальные инварианты для delta-state модели:
 
-- показать факт в replay;
-- не засчитать его напрямую в stats;
-- потом доразрешить кейс через admin fix.
+- если у entity изменилось любое из полей состояния, это должно появиться в state update;
+- отсутствие state в кадре означает "состояние не изменилось";
+- исчезновение entity не должно кодироваться только отсутствием state, для этого нужен explicit факт вроде `entityDespawned`;
+- смерть и другие critical transitions должны оставаться явными и reconstructable.
 
-## 10. Правила атрибуции для событий
+### 16.4. Review target for next refactor
 
-Все видимые боевые факты в `normalized` уже должны иметь resolved attribution.
+При следующем рефакторинге `normalized` желательно привести к следующему виду:
 
-Для событий типа:
-
-- `kill`;
-- `hit`;
-- `action`;
-
-нужно хранить привязку не только к `entityId`, но и к игроку, если он определён:
-
-- `sourceEntityId` / `killerEntityId`;
-- `sourcePlayerId` / `killerPlayerId`;
-- `sourcePlayerSessionId` / `killerPlayerSessionId`;
-- `sourceUnitSessionId` / `killerUnitSessionId`.
-
-Аналогично для цели:
-
-- `targetEntityId` / `victimEntityId`;
-- `targetPlayerId` / `victimPlayerId`;
-- `targetPlayerSessionId` / `victimPlayerSessionId`;
-- `targetUnitSessionId` / `victimUnitSessionId`.
-
-Дополнительно нужно хранить attribution status:
-
-- `status`;
-- `statsCountable`;
-- `reviewCaseId`.
-
-Это нужно затем, чтобы `derived` ничего не расследовал.
-
-Принцип:
-
-- `normalized` уже знает, чей это килл;
-- `derived` только считает `+1 kill`, `+1 death`, `+1 hit`.
-
-## 11. Инварианты
-
-Обязательные правила консистентности:
-
-- один `playerSession` принадлежит одному `playerId`;
-- у одного `playerSession` в один кадр не должно быть более одного активного `unitSession`;
-- один `unitSession` относится ровно к одному `entityId`;
-- смена `entityId` всегда закрывает старый `unitSession`;
-- возврат на старый `entityId` всегда создаёт новый `unitSession`;
-- смерть юнита закрывает активный `unitSession`;
-- выход после смерти не создаёт `disconnected_owned`;
-- если `entity` никогда не был занят игроком, player-attribution у его боевых событий должен быть `null`;
-- если identity не подтверждена, replay-visible событие сохраняется, а stats-attribution помечается как `statsCountable: false`.
-
-## 12. Главное правило truth-layer
-
-В `normalized` должны жить все видимые и статистические факты:
-
-- кто кем владел;
-- когда игрок был disconnected;
-- когда ownership продолжался после disconnect;
-- чей это килл;
-- чья это смерть;
-- кто в какой момент был привязан к какому `entity`.
-
-`derived` не должен:
-
-- догадываться, кому засчитать килл;
-- расследовать ownership;
-- выводить player-attribution из сырых имён или косвенных признаков.
-
-`derived` должен только читать truth из `normalized` и считать агрегаты.
+1. direct replay truth живёт в основном `normalized`;
+2. anomalous/inferred/review material уходит в отдельный audit/review слой;
+3. `states` могут стать delta-based, если сохраняется полный change history;
+4. `playerSession` contract остаётся fixed: one per player per mission.
